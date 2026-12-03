@@ -1,4 +1,15 @@
 {
   "version": 1,
-  "notes": {}
+  "notes": {
+    "https://openalex.org/W4225345719": {
+      "text": "1. 基于局部平面假设的正射校正：利用 VIO 恢复的稀疏点云拟合局部地面平面，通过 Homography 将倾斜影像正射化，消除对 Nadir Camera 的依赖。\n\n2. 概率化的影像匹配模型：统计正确和错误位姿下的影像匹配分数分布，选择区分能力最强的匹配指标（Moravec），通过核密度估计（KDE）将匹配分数转换为粒子权重。\n\n3. 基于粒子滤波的绝对定位：利用 VIO 传播多个位姿假设，利用正射影像地图匹配更新粒子权重，逐步消除错误假设，实现粗略初始位置、未知航向条件下的全局定位，并抑制 VIO 的累积漂移。",
+      "title": "GNSS-denied geolocalization of UAVs by visual matching of onboard camera images with orthophotos",
+      "updatedAt": "2026-12-03T21:45:50.597Z"
+    },
+    "https://openalex.org/W2968394312": {
+      "text": "1. 特征学习（pixloc）\n人为制造已知的图像错位，利用迭代优化恢复正确的几何变换，根据恢复误差训练 CNN，使其学会提取更有利于图像配准的特征。\n\n2. 跨域泛化\n仅使用不同年份、季节的卫星影像训练 CNN，通过随机 Homography 模拟视角变化，直接应用于 UAV–Satellite 配准。\n\n3. 联合优化\nE = E_UAV-UAV + λ * E_UAV-Map\n帧间比较原始像素，跨模态比较 CNN 特征。\n每4帧联合优化一次，仅2帧直接与地图配准，利用帧间运动关系共同修正所有帧的位置。\nλ = 0.35，经验取值。\n\n4. 失败机制\n帧间运动误差累积 → 地图区域选错 → 图像重叠不足 → 配准失败。\n采用短滑动窗口，频繁利用地图修正累积误差。",
+      "title": "GPS-Denied UAV Localization using Pre-existing Satellite Imagery",
+      "updatedAt": "2026-12-03T21:45:56.988Z"
+    }
+  }
 }
