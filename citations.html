@@ -2,6 +2,9 @@
 :root{--bg:#f3f4f2;--surface:#fcfcfb;--ink:#0b0b0b;--muted:#52514e;--line:#dedfda;--soft:#eaece7;--accent:#253c4c;--shadow:0 8px 28px #2028200b;color-scheme:light}*{box-sizing:border-box}body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI","Noto Sans CJK SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}body.dark{--bg:#121413;--surface:#1a1a19;--ink:#f0efec;--muted:#c3c2b7;--line:#383c38;--soft:#282e29;--accent:#d5e4d8;--shadow:0 8px 28px #0003;color-scheme:dark}button,input,select{font:inherit}button,select{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px 10px;cursor:pointer}button:hover{background:var(--soft)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}button.active{background:var(--accent);color:var(--surface)}header{height:82px;display:flex;align-items:center;gap:20px;padding:14px 24px;border-bottom:1px solid var(--line);background:var(--surface)}.brand{flex:1}.eyebrow{font-size:10px;letter-spacing:2px;color:var(--muted)}h1{font-size:23px;letter-spacing:-.6px;margin:1px 0;font-weight:650}h2{font-size:14px;margin:0 0 13px}h3{font-size:13px;margin:18px 0 8px}.modes{display:flex;gap:4px;padding:4px;background:var(--soft);border-radius:12px}main{display:grid;grid-template-columns:250px minmax(0,1fr) 290px;gap:14px;padding:14px;height:calc(100dvh - 126px)}aside,.stage{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}aside{padding:18px;overflow:auto}.stage{position:relative;overflow:hidden;min-height:420px;touch-action:none}canvas{width:100%;height:100%;display:block;touch-action:none}.row{display:flex;gap:8px;align-items:center}.between{justify-content:space-between}.group{padding:15px 0;border-bottom:1px solid var(--line)}label.check{display:flex;align-items:center;gap:8px;margin:10px 0;cursor:pointer}input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}input[type=range]{width:100%;accent-color:var(--accent)}input[type=search]{width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}select{width:100%}.small{font-size:12px;color:var(--muted)}.cluster{margin:10px 0;padding-left:12px;border-left:3px solid var(--line)}.cluster b{font-size:12px}.cluster p{font-size:11px;color:var(--muted);margin:3px 0}.tools{position:absolute;top:14px;left:14px;right:14px;display:flex;gap:5px;flex-wrap:wrap;pointer-events:none}.tools button{pointer-events:auto;background:var(--surface);box-shadow:var(--shadow);font-size:12px}.graphnote{position:absolute;bottom:14px;left:16px;right:16px;font-size:11px;color:var(--muted);pointer-events:none}.badge{border:1px solid var(--line);padding:3px 6px;border-radius:5px;font-size:10px}.stats{height:44px;padding:9px 24px;border-top:1px solid var(--line);display:flex;gap:20px;align-items:center;background:var(--surface);font-size:12px;color:var(--muted)}#detailsTitle{font-size:19px;line-height:1.35;margin:12px 0}.meta{padding:9px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.meta b{display:block;font-size:10px;letter-spacing:.5px;color:var(--muted);margin-bottom:3px}a{color:var(--ink);text-underline-offset:3px}.paper{width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:9px 3px;background:transparent;font-size:12px}.paper span{display:block;font-size:10px;color:var(--muted)}#nodeList{max-height:260px;overflow:auto}.tooltip{position:absolute;z-index:8;pointer-events:none;max-width:360px;max-height:70%;overflow:hidden;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 28px #0003;font-size:12px;white-space:pre-line}.intro{position:absolute;z-index:5;left:50%;top:50%;transform:translate(-50%,-50%);width:min(390px,90%);padding:26px;border:1px solid var(--line);background:var(--surface);box-shadow:0 18px 80px #0002;border-radius:18px}.intro p{color:var(--muted)}.hidden{display:none!important}button,input,aside{transition:background .18s,color .18s,border-color .18s}.railClosed main{grid-template-columns:minmax(0,1fr) 290px}.railClosed #controls{display:none}.detailsClosed main{grid-template-columns:250px minmax(0,1fr)}.detailsClosed #right{display:none}.railClosed.detailsClosed main{grid-template-columns:1fr}#suggest{max-height:180px;overflow:auto}.legendMark{font-size:12px;line-height:1.9}#motion{color:var(--muted);font-size:11px;padding:6px 0}@media(max-width:1100px){.detailsClosed #right{display:block;position:absolute;z-index:12;right:8px;top:96px;width:290px;max-height:76vh}main{grid-template-columns:220px minmax(0,1fr)}#right{display:none}.railClosed main{grid-template-columns:1fr}header{gap:8px;padding:10px}h1{font-size:18px}.eyebrow{display:none}}@media(max-width:700px){header{height:auto;flex-wrap:wrap}header .brand{min-width:180px}main{height:calc(100dvh - 160px);grid-template-columns:1fr;padding:6px}#controls{display:none}.stats{gap:8px;padding:6px;flex-wrap:wrap;height:auto}.modes button{font-size:12px}.railClosed #controls{display:block;position:absolute;z-index:10;left:6px;top:110px;width:245px;max-height:70vh}.stage{min-height:300px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .partition-control{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:11px;white-space:nowrap}header #partition{width:auto;min-width:125px}.method-panel{border-top:1px solid var(--line);padding:11px 0;margin-top:8px}.method-panel h3{font-size:12px;margin:0 0 5px}.method-panel p{font-size:11px;color:var(--muted);margin:0}
+#nextList{max-height:none;overflow:visible}
+.paper-note:empty{display:none}
+.note-preview.note-readonly{display:block}
 .next-paper{padding:8px 0 10px;border-bottom:1px solid var(--line)}
 .next-paper .paper{border:0;padding:2px 3px 5px}
 .paper-note{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin:2px 3px}
@@ -84,21 +87,21 @@ Object.assign(I.en,{
   noteHint:'Saved in this browser',noteSave:'Save and close',noteCancel:'Close',noteRemove:'Delete note',noteError:'Could not save your note. Please try again.'
 });
 Object.assign(I.zh,{
-  syncConnect:'连接 GitHub',syncSettings:'同步设置',syncClose:'关闭',syncDisconnect:'断开连接',
-  syncInfo:'停笔 2 秒后自动同步。笔记写入 eki-Shalll/uav-loc-explorer，所有人均可查看。',
+  syncConnect:'作者授权',syncSettings:'编辑设置',syncClose:'关闭',syncDisconnect:'退出编辑',
+  syncInfo:'仅 eki-Shalll 账号可开启编辑。停笔 2 秒后自动同步到 GitHub，笔记公开可读。',
   syncTokenHelp:'创建 Token，仓库仅选 uav-loc-explorer，Contents 设为 Read and write',
-  syncTokenLabel:'GitHub Token',syncTokenSession:'Token 仅保留在当前标签页会话中。',
-  syncLocal:'已保存在浏览器 · 连接 GitHub 后同步',syncReady:'GitHub 已连接',syncPending:'已保存在浏览器 · 等待同步',
+  syncTokenLabel:'eki-Shalll 的 GitHub Token',syncTokenSession:'Token 仅保留在当前标签页会话中。',
+  syncReadOnly:'只读浏览',syncVerifying:'正在验证作者身份…',syncOwnerOnly:'仅 eki-Shalll 账号可开启编辑。',syncAuthError:'作者授权失败或已失效 · 当前只读，请重新授权',syncPending:'已保存在浏览器 · 等待同步',
   syncDone:'已同步到 GitHub',syncWriting:'正在同步到 GitHub…',
   syncReadError:'读取 GitHub 笔记失败，本地笔记仍可编辑',syncWriteError:'GitHub 同步失败，本地笔记已保留，请重试',
   syncConnectError:'连接失败，请检查 Token 的有效期及仓库 Contents 写入权限。'
 });
 Object.assign(I.en,{
-  syncConnect:'Connect GitHub',syncSettings:'Sync settings',syncClose:'Close',syncDisconnect:'Disconnect',
-  syncInfo:'Syncs automatically 2 seconds after typing stops. Notes are public in eki-Shalll/uav-loc-explorer.',
+  syncConnect:'Author access',syncSettings:'Edit settings',syncClose:'Close',syncDisconnect:'Exit editing',
+  syncInfo:'Only eki-Shalll can enable editing. Notes are public and sync to GitHub 2 seconds after typing stops.',
   syncTokenHelp:'Create a token for uav-loc-explorer only, with Contents set to Read and write',
-  syncTokenLabel:'GitHub token',syncTokenSession:'The token stays in this tab session only.',
-  syncLocal:'Saved in browser · Connect GitHub to sync',syncReady:'GitHub connected',syncPending:'Saved in browser · Sync pending',
+  syncTokenLabel:'GitHub token for eki-Shalll',syncTokenSession:'The token stays in this tab session only.',
+  syncReadOnly:'Read only',syncVerifying:'Verifying author identity…',syncOwnerOnly:'Only eki-Shalll can enable editing.',syncAuthError:'Author authorization failed or expired. Read only until authorized again.',syncPending:'Saved in browser · Sync pending',
   syncDone:'Synced to GitHub',syncWriting:'Syncing to GitHub…',
   syncReadError:'Could not load GitHub notes. Local notes remain editable',syncWriteError:'GitHub sync failed. Local notes are preserved. Please retry',
   syncConnectError:'Connection failed. Check the token expiry and repository Contents write permission.'
@@ -251,7 +254,7 @@ Object.defineProperty(window.explorer,'partition',{get(){return partition}});
 $('#partition').addEventListener('change',()=>{setPartition($('#partition').value);$('#cluster').value='';if(mode==='panels')fit();translate();alpha=.85;draw()});
 $('#panels').addEventListener('click',()=>{fit();draw()});
 </script>
-<script src="notes.js"></script>
+<script src="notes.js?v=20261203-readonly"></script>
 <script>
 translate();resize();requestAnimationFrame(loop);
 </script></html>
