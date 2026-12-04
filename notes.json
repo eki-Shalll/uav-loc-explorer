@@ -20,6 +20,11 @@
       "text": "不依赖预先建立的 DSM、DEM 或三维地图，而是利用无人机飞行过程中恢复的局部三维结构，为二维卫星影像的特征点补充高度信息，再通过 PnP 求解绝对位姿",
       "title": "A Novel Scene-Matching Positioning Approach for Low-Altitude UAVs Considering Elevation Differences in Satellite Images",
       "updatedAt": "2026-12-03T22:34:33.322Z"
+    },
+    "https://openalex.org/W4389692320": {
+      "text": "从网络结构上实现旋转不变性，而不是依赖旋转数据增强。",
+      "title": "An Oblique-Robust Absolute Visual Localization Method for GPS-Denied UAV With Satellite Imagery",
+      "updatedAt": "2026-12-04T20:35:36.328Z"
     }
   }
 }
