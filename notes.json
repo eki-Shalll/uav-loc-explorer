@@ -22,9 +22,9 @@
       "updatedAt": "2026-12-03T22:34:33.322Z"
     },
     "https://openalex.org/W4389692320": {
-      "text": "从网络结构上实现旋转不变性，而不是依赖旋转数据增强。",
+      "text": "从网络结构上实现旋转不变性，而不是依赖旋转数据增强。\n\n利用正确匹配点在卫星影像上的空间聚集性实现全局定位。",
       "title": "An Oblique-Robust Absolute Visual Localization Method for GPS-Denied UAV With Satellite Imagery",
-      "updatedAt": "2026-12-04T20:35:36.328Z"
+      "updatedAt": "2026-12-04T20:35:41.279Z"
     }
   }
 }
