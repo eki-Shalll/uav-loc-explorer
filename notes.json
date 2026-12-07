@@ -25,6 +25,11 @@
       "text": "从网络结构上实现旋转不变性，而不是依赖旋转数据增强。\n\n利用正确匹配点在卫星影像上的空间聚集性实现全局定位。\n\n匹配点不是越多越好，空间分布也会影响位姿精度。",
       "title": "An Oblique-Robust Absolute Visual Localization Method for GPS-Denied UAV With Satellite Imagery",
       "updatedAt": "2026-12-04T20:35:47.026Z"
+    },
+    "https://openalex.org/W4401747847": {
+      "text": "STHN（RA-L 2024）— Cold-start / Relocalization\n- 利用 dense feature 的 all-pairs correlation，直接在大幅卫星地图中估计小幅 query 的 Homography，无需逐块检索。支持最大 512 m 的初始位置偏差，平均定位误差约 12 m。\n- 粗定位后裁剪原始卫星地图，再进行 Homography estimation，在不增加网络输入尺寸的情况下兼顾搜索范围和配准精度。\n- 实验发现，当粗定位已经足够准确时，learned refinement 反而可能降低精度。",
+      "title": "STHN: Deep Homography Estimation for UAV Thermal Geo-Localization With Satellite Imagery",
+      "updatedAt": "2026-12-07T18:56:02.744Z"
     }
   }
 }
