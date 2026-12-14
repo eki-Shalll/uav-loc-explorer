@@ -32,9 +32,9 @@
       "updatedAt": "2026-12-07T18:56:08.536Z"
     },
     "https://openalex.org/W7165905707": {
-      "text": "1. 通过dsm投影确定裁剪dom的范围，对距离相机近的点使用更大的权重",
+      "text": "1. 通过dsm投影确定裁剪dom的范围，对距离相机近的点使用更大的权重——影响DOM裁剪中心\n2.",
       "title": "OrthoTrack: Continuous 6-DoF UAV Trajectory Estimation Anchored in Public Orthophotos",
-      "updatedAt": "2026-12-14T18:23:35.810Z"
+      "updatedAt": "2026-12-14T18:25:56.703Z"
     }
   }
 }
