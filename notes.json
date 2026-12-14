@@ -32,9 +32,9 @@
       "updatedAt": "2026-12-07T18:56:08.536Z"
     },
     "https://openalex.org/W7165905707": {
-      "text": "1. 通过dsm投影确定裁剪dom的范围，是 visibility-aware（可见性感知）的，但不是 localizability-aware（可定位性感知）的。 它解决的是相机可能看到哪里，而不是相机看到的哪些区域最有利于定位。",
+      "text": "1. 通过dsm投影确定裁剪dom的范围，对距离相机近的点使用更大的权重",
       "title": "OrthoTrack: Continuous 6-DoF UAV Trajectory Estimation Anchored in Public Orthophotos",
-      "updatedAt": "2026-12-14T18:23:09.423Z"
+      "updatedAt": "2026-12-14T18:23:35.810Z"
     }
   }
 }
