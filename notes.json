@@ -45,6 +45,11 @@
       "text": "1，数据集贡献，\n2，在具有较大噪声的初始位姿周围生成多个候选位姿，通过渲染和特征匹配选择最佳初始化，再进行迭代位姿修正",
       "title": "Render-and-Compare: Cross-view 6-DoF Localization from Noisy Prior",
       "updatedAt": "2026-12-21T20:36:01.146Z"
+    },
+    "https://openalex.org/W3106462076": {
+      "text": "作者发现，Aachen Day-Night 数据集原本提供的参考位姿本身就存在较大误差。\n\n甚至有可能出现这样的情况：一个新的定位算法已经算出了比 Ground Truth 更准确的位姿，却因为与 Ground Truth 不一致而被判定为定位失败。",
+      "title": "Reference Pose Generation for Long-term Visual Localization via Learned Features and View Synthesis",
+      "updatedAt": "2026-12-21T20:48:00.934Z"
     }
   }
 }
