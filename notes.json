@@ -37,9 +37,9 @@
       "updatedAt": "2026-12-14T18:25:56.703Z"
     },
     "https://openalex.org/W4415251315": {
-      "text": "冷启动，范围：底图边长的 15%；约十数米级AdHoP：利用第一次匹配估计 Homography，将正射底图变换到接近查询影像的视角，再重新匹配。",
+      "text": "冷启动，范围：底图边长的 15%；约十数米级\nAdHoP：利用第一次匹配估计 Homography，将正射底图变换到接近查询影像的视角，再重新匹配。",
       "title": "OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata",
-      "updatedAt": "2026-12-21T19:42:21.189Z"
+      "updatedAt": "2026-12-21T19:42:23.473Z"
     }
   }
 }
