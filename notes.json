@@ -42,9 +42,9 @@
       "updatedAt": "2026-12-21T19:42:23.473Z"
     },
     "https://openalex.org/W4386159072": {
-      "text": "1，数据集贡献，\n2，在具有较大噪声的初始位姿周围生成多个候选位姿，通过渲染和特征匹配选择最佳初始化，再进行迭代位姿修正。",
+      "text": "1，数据集贡献，\n2，在具有较大噪声的初始位姿周围生成多个候选位姿，通过渲染和特征匹配选择最佳初始化，再进行迭代位姿修正",
       "title": "Render-and-Compare: Cross-view 6-DoF Localization from Noisy Prior",
-      "updatedAt": "2026-12-21T20:35:59.127Z"
+      "updatedAt": "2026-12-21T20:36:01.146Z"
     }
   }
 }
