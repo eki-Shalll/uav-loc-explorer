@@ -35,6 +35,11 @@
       "text": "1. 通过dsm投影确定裁剪dom的范围，对距离相机近的点使用更大的权重——影响DOM裁剪中心\n2.",
       "title": "OrthoTrack: Continuous 6-DoF UAV Trajectory Estimation Anchored in Public Orthophotos",
       "updatedAt": "2026-12-14T18:25:56.703Z"
+    },
+    "https://openalex.org/W4415251315": {
+      "text": "冷启动，范围：也就是底图边长的 15%",
+      "title": "OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata",
+      "updatedAt": "2026-12-21T19:41:56.010Z"
     }
   }
 }
