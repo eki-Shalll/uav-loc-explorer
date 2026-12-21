@@ -40,6 +40,11 @@
       "text": "冷启动，范围：底图边长的 15%；约十数米级\nAdHoP：利用第一次匹配估计 Homography，将正射底图变换到接近查询影像的视角，再重新匹配。",
       "title": "OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata",
       "updatedAt": "2026-12-21T19:42:23.473Z"
+    },
+    "https://openalex.org/W4386159072": {
+      "text": "1，数据集贡献，\n2，在具有较大噪声的初始位姿周围生成多个候选位姿，通过渲染和特征匹配选择最佳初始化，再进行迭代位姿修正。",
+      "title": "Render-and-Compare: Cross-view 6-DoF Localization from Noisy Prior",
+      "updatedAt": "2026-12-21T20:35:59.127Z"
     }
   }
 }
