@@ -1,0 +1,31 @@
+id	title	year	positions	branch	on_tree	sentence_zh	code	weights	licence
+flexglue	FlexGlue: Sparse-to-Dense Feature Matching and Visual Disambiguation	2026	M5,M6,M8,M9,M10	C	yes	先判断两张图是不是同一处，再给选中的点配对	有	有	MIT；主干按 DINOv3 许可
+loma2026	LoMa: Local Feature Matching Revisited	2026	MD,MT,M3,M5,M6,M8	C	yes	LightGlue 结构不变，靠 17 个数据集和大模型变强	有	有，另有可商用的一份	MIT
+orientation2026	Who Handles Orientation? Investigating Invariance in Feature Matching	2026	MD,MT,M5,M6	C	no	LoMa 的抗旋转版：训练时把图随意旋转	有（在 LoMa 里）	有	MIT
+raco2026	RaCo: Ranking and Covariance for Practical Learned Keypoints	2026	M3,M10	B	yes	每个关键点自带误差椭圆，训练不需要图对	有	有	Apache-2.0
+traqpoint2026	From Pairs to Sequences: Track-Aware Policy Gradients for Keypoint Detection	2026	MT,M3	B	yes	按一个点能被跟多久来训练选点	有	有	Apache-2.0
+edgepoint22025	EdgePoint2: Compact Descriptors for Superior Efficiency and Accuracy	2025	M3,M5	B	yes	给小电脑用的极小网络，描述只有 32 到 64 个数	有	没写明	MIT
+upal2026	Unified and Efficient Point-Line Local Features	2026	M3,M5	B	no	一个小网络同时给出点、线和描述	有	有	Apache-2.0
+ssmb2026	SSMB: Self-Supervised Local Feature Detection under Motion Blur	2026	M3	B	no	专为运动模糊训练的选点	没有	没有	没写
+ultramatch2026	UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching	2026	M7,M8,M9	D	yes	粗配时只比选中的几块，不算全部相似度	有	有	Apache-2.0
+redimatch2026	REDI-Match: Rotation-Equivariant Distillation for Efficient and Robust Dense Matching	2026	M5,M7,M8,M9	D	yes	特征网络本身不怕图像转 90 度	有，训练代码没放	有	Apache-2.0
+mvroma2026	MV-RoMa: From Pairwise Matching into Multi-View Track Reconstruction	2026	M6,M9	D	no	一张图同时配几张图，轨迹前后一致	有	有	没写
+sure2026	SURE: Semi-dense Uncertainty-REfined Feature Matching	2026	M8,M9,M10	D	no	半稠密匹配，每个点对附带误差大小	有	提到，没核对	没写
+core2026	Semi-Dense Matching Uncertainty Is Not Just Local Confidence	2026	M10,M12	C	no	用 9 个参数给现成匹配补上可信的误差	有	用原匹配器的	没写
+corematch2026	CoReMatch: Recurrent Continuous Coordinate Refinement for Real-Time Robotic Feature Matching	2026	M9	D	no	反复修正坐标，不建相似度表	仓库是空的	没有	没写
+loretta2026	LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching	2026	M2,M9,M12	D	no	遥感图：先估整体变形并对齐，再逐像素细配	没找到	没有	没写
+fast2026	FAST: Flow Any Scene Transformer	2026	M6,M9	D	no	光流和匹配共用一个由 DINOv3 改成的网络	没有	没有	没写
+wovenanchor2026	WovenAnchor Matcher: Specialized Intra- and Inter-Image Context Modeling for Feature Matching	2026	M6,M8,M9	D	no	450 万参数的半稠密匹配，分开看本图和对方图	有	有	MIT
+samatcher2026	SAMatcher: Dense Co-Visibility Modeling via Cross-View Fusion for Scale-Imbalance Image Matching	2026	M2	F	no	比例差很大时，先圈出共同拍到的区域再裁图	有	有	代码没写；权重 Apache-2.0
+preserve2026	Preserve, Then Resolve: Many-to-Many Association and Robust Estimation with General-Purpose Visual Features	2026	M8,M10,M12	C	no	每个点先留几个候选，由抽样试解来决定	有	公开的 DINOv3	BSD
+xrefine2026	XRefine: Attention-Guided Keypoint Match Refinement	2026	M9	C	no	配完以后只看两个小块，修到不足一个像素	有	有	AGPL-3.0
+spider2025	SPIDER: Spatial Image CorresponDence Estimator for Robust Calibration	2025	M5,M6,M7,M8,M9	F	no	两种匹配输出合用，专配空中图和地面图	没有	没有	没写
+dmap2026	DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction	2026	M6,M7,M9,M11,M12	E	yes	从三维大模型特征读出对应，再多图一起优化	有	有	代码 Apache-2.0；权重非商用
+blast3r2026	BLASt3R: Bundle Adjustment of Any Image Set with Multi-View Matching and Monocular Priors	2026	M5,M6,M8,M9,M10,M11,M12	E	yes	记住以前的图，多图逐像素匹配后一起优化	有	有	非商用
+speedymast3r2025	Speedy MASt3R	2025	M5,M6,M8	E	no	不重新训练，把 MASt3R 提速约一倍	没有	没有	没写
+vggtknow2026	Does VGGT Know What It Does Not Know?	2026	M10	C	yes	从 VGGT 内部特征读出这对图的位姿算错了	没有	没有	没写
+skyreg2026	Pixel-wise Geo-registration of Drone and Satellite Images	2026	M11,M12	F	yes	MASt3R 改训成无人机图对卫星图，按三维对齐	只有数据	没有	没写
+uavvomatch2026	Evaluation of Image Matching Methods for Visual Odometry on UAVs	2026	M3,M5,M8,M12	-	no	只测试：五种匹配法做俯视无人机里程计	没有	不需要	没写
+matchercompass2026	MatcherCompass: A Deployment-Aware Benchmark to Guide Image Matcher Selection in the Wild	2026	M5,M8	-	no	只测试：九种匹配法在四种显卡上的速度和精度	网页在，没找到仓库	不需要	没写
+aerialblocks2025	An Evaluation of DUSt3R/MASt3R/VGGT 3D Reconstruction on Photogrammetric Aerial Blocks	2025	M11,M12	-	no	只测试：航拍图上的 DUSt3R、MASt3R 和 VGGT	没有	不需要	没写
+glue2025	To Glue or Not to Glue? Classical vs Learned Image Matching for Mobile Mapping Cameras to Textured Semantic 3D Building Models	2025	M3,M5,M8,M12	-	no	只测试：照片直接配城市模型的墙面贴图	有	不需要	CC-BY-NC

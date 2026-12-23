@@ -1,0 +1,65 @@
+id	title	year	positions	branch	on_tree	sentence_zh	code	weights	licence	published	source
+araft2026	Anchored Rank-Adversarial Fine-Tuning of Pretrained Visual Place Recognition Models	2026	T	B	no	给已训练好的模型再做对抗训练，抵抗恶意改动的图	论文给了地址，没有查	没有查	没查到	预印本	vpr_rivals_20261223
+asymloc2026	AsymLoc: Towards Asymmetric Feature Matching for Efficient Visual Localization	2026	T,R3,R7	C	no	地图用大网络、查询用小网络，两边特征仍能直接比	没找到	没找到	没查到	预印本	vpr_rivals_20261223
+bisa2026	One Affinity, Two Axes: Bidirectional Slot Attention for Iterative Aggregation across the Structure--Detail Spectrum in Visual Retrieval	2026	T,R3	B	no	反复几轮分配小块，逐步丢掉没用的，得到短向量	没找到	没找到	没查到	预印本	vpr_rivals_20261223
+color2026	CoLoR: The Devil is in Scene Coordinate Regression for Large-Scale Visual Localization	2026	T,R4,R7	D	yes	先学多张图都看得到的点，再补其余的，一个网络装大场景	没有	没有	没写	CVPR 2026	sota_2026_20261223
+conformalvpr2026	Conformal Prediction for Reliable Visual Place Recognition	2026	R5,R10	F	yes	交出一组候选而不是一个；一个都不够像就交空组	没有	没有	没写	预印本	sota_2026_20261223
+continuloc2026	ContinuLoc: Continuous Pose Inference over Neural Fields for UAV Geo-Localization	2026	R4,R5,R9	E	yes	地图装进可按位置、朝向、高度查询的网络，直接搜位姿	有	有	MIT + NO CLAUDE（MITNC-1.0，第 2 节排除 Anthropic，用前先读）；权重 Apache-2.0	NeurIPS 2026	sota_2026_20261223
+daynight2026	A Unified Benchmark and Modality-Adaptive Network for Day-Night Drone-View Geo-Localization Tasks	2026	T,R3	E	no	白天和红外夜间的无人机图用同一网络对卫星图；新数据集	有	没找到	没写	预印本	vpr_rivals_20261223
+dcvlaq2026	DC-VLAQ: Query-Residual Aggregation for Robust Visual Place Recognition	2026	T,R3	B	no	把 DINOv2 和 CLIP 的特征合起来，再按提问累加残差	没找到	没找到	没查到	预印本	vpr_rivals_20261223
+dsmquality2026	Observation Quality in DSM-Assisted Aerial Localization: A Benchmark and Base-Anchored Uncertainty Calibration	2026	R9(e),R10	F	no	位姿不动，事后给它配误差椭圆，比例由另一批照片定	没有	不需要	没写	预印本	sota_2026_20261223
+effvpr2026	EfficientVPR: Toward Efficient Visual Place Recognition via Scene-Aware Prompt Tuning and Adaptive Feature Enhancement	2026	T,R3	B	no	小主干加随场景变的提示和局部增强，求快	有	没找到	没写	预印本	vpr_rivals_20261223
+folpp2026	Region Matters: Efficient and Reliable Region-Aware Visual Place Recognition	2026	T,R3,R10	B	no	在 FoL 上加可靠度图，并自动决定重排几个候选	有（与 FoL 同一仓库）	有 FoL 的	Apache-2.0	预印本	vpr_rivals_20261223
+hevpr2026	HE-VPR: Height Estimation Enabled Aerial Visual Place Recognition Against Scale Variance	2026	T,R3,R4,R5	B	no	先估高度，只在同高度的分库里搜；用于俯视航拍	有	有	没写	预印本	vpr_rivals_20261223
+hpr2026	Recovering from Pose-Selection Failures in Repeated Visual Localization	2026	R10,RS	F	no	由前几次位姿外推，当前结果离得远就换另一个候选	没有	不需要	没写	预印本	sota_2026_20261223
+imloc2026	ImLoc: Revisiting Visual Localization with Image-based Representation	2026	R4,R7,R8,R9	C	no	地图只存带深度的照片，检索后稠密匹配，不建点云	答应放进 hloc，还没有	公开的 RoMa、MegaLoc	hloc 是 Apache-2.0	预印本	sota_2026_20261223
+invariant2026	What Should Visual Place Recognition Be Invariant To? Rethinking Condition Invariance in Visual Place Recognition	2026	R3,R5 (e)	-	no	只测试：混入同天气的干扰图，看模型认地点还是认天气	没找到	不适用	没查到	预印本	vpr_rivals_20261223
+kappaplace2026	KappaPlace: Learning Hyperspherical Uncertainty for Visual Place Recognition via Prototype-Anchored Supervision	2026	T,R10	F	yes	给已有的检索模型加一个学出来的“把握”，不改检索结果	有	没写明	MIT	预印本	sota_2026_20261223
+keyloc2026	KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization	2026	R3,R4,R7,R9	C	yes	地图点取自照片的关键点，由深度抬到三维，不用渲染	有	SuperPoint（非商用）	MIT；SuperPoint 非商用	预印本	sota_2026_20261223
+latematch2026	LateMatch: Breaking the Interaction Bottleneck via Cacheable Matching for Efficient Visual Localization	2026	R4,R7	C	no	匹配网络里只看单张图的部分提前算好存进地图	有	没找到	Apache-2.0	预印本	vpr_rivals_20261223
+liteloc2026	Efficient Sparse-to-Dense Visual Localization via Compact Gaussian Scene Representation and Accelerated Dense Pose Estimation	2026	R4,R7,R9	C	no	去掉高斯地图里的颜色，只留特征，省存储	没有	没有	没写	预印本	sota_2026_20261223
+lodlocv32026	LoD-Loc v3: Generalized Aerial Localization in Dense Cities using Instance Silhouette Alignment	2026	R1,R6,R9	C	no	把楼一栋栋分开，和没有纹理的城市模型对轮廓	项目页在，没找到仓库	没有	没写	预印本	sota_2026_20261223
+lodlocv42026	LoD-Loc v4: Towards Generalized Aerial Visual Localization via Panoptic LoD 3D Map Registration	2026	R1,R6,R9	C	yes	城市模型再加道路、植被、地形，没有楼的地方也能用	没有	没有	没写	预印本	sota_2026_20261223
+merloc2026	MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References	2026	R2,R4,R5	C	no	由高斯地图先渲染好密集视角；有大概位姿时按位姿挑参考	没找到	不适用	没查到	预印本	vpr_rivals_20261223
+meshsources2026	An Analysis of the Impact of Geospatial Data Sources on Mesh-Based Localisation Performance	2026	RM,R1,R2,R7 (e)	-	no	只测试：三种网格对比，并给“网格够不够细”打分	没有	不需要	没写	ISPRS Archives 2026	sota_2026_20261223
+nvsvpr2026	Systematic Evaluation of Novel View Synthesis for Video Place Recognition	2026	R2,R3 (e)	-	no	只测试：把合成的新视角混进图库，检索会变差多少	没找到自己的	不适用	没查到	预印本	vpr_rivals_20261223
+obliqueloc2026	ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map	2026	RV,R7,R9,R10,RS	E	yes	斜视的一小段先重建，投到地面再对卫星图，不要高程	没有	没有	没写	预印本	sota_2026_20261223
+on3r2026	Sparse–View Localization via Online Neural 3D Regression	2026	R8,R9	C	no	每次查询现场训练小网络，给匹配点猜三维坐标	有	不需要	MIT	预印本	sota_2026_20261223
+pairretrieval2026	Evaluation of Visual Place Recognition Methods for Image Pair Retrieval in 3D Vision and Robotics	2026	R3,R5 (e)	-	no	只测试：检索模型用来给三维重建挑图对，谁好	没找到	不适用	没查到	预印本	vpr_rivals_20261223
+posedref2026	What Do Learned 3D Models Add to Localization from Posed References?	2026	R7,R9,R10 (e)	-	no	只测试：同样的参考图，学出来的三维模型不如几何求解	没有	不需要	没写	预印本	sota_2026_20261223
+qdavpr2026	QdaVPR: A novel query-based domain-agnostic model for visual place recognition	2026	T,R3	B	no	训练时加对抗，让向量分不出天气和风格	有	说会放出	没写	预印本	vpr_rivals_20261223
+quantile2026	Quantile Transfer for Reliable Operating Point Selection in Visual Place Recognition	2026	T,R10	F	no	用一小段有标注的行程，把分数门槛换算到新地方	仓库在，代码未放（coming soon）	不需要	没写	IROS 2026	sota_2026_20261223
+reace2026	ReACE: Revisiting Local Descriptors for Accelerated Coordinate Encoding	2026	R3,R4,R7	D	no	在 ACE 里加关键点和局部描述，建图约六分钟	论文给的地址打不开	没有	没写	预印本	sota_2026_20261223
+recoloc2026	Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization	2026	R4,R7,R9	C	no	每个高斯当一小块区域，配上后再算块里的准确点	有	没写明	非商用	预印本	sota_2026_20261223
+ricloc2026	Reference-Induced Consensus for Selective Posed-Reference Visual Localization	2026	R5,R9,R10	F	yes	八张参考图各给一个位姿，取共识；散得开就拒绝	有	用 VGGT 和 MegaLoc 的	没写	预印本	sota_2026_20261223
+safevpr2026	SAFEVPR: Patch-Based Verification with Empirical FDR Control for Cross-Condition Sequence Visual Place Recognition	2026	T,R10	F	yes	看小块互相配上的比例，分五档各定门槛，控制误收	有	公开的 DINOv2	MIT	IEEE RA-L 2026（已接收）	sota_2026_20261223
+satfree2026	Satellite-Free Training for Drone-View Geo-Localization	2026	T,R3	E	no	训练不用卫星图：由无人机图重建，再渲染成各角度来学	有	没查清	没写	预印本	vpr_rivals_20261223
+splathloc2026	Hierarchical Visual Relocalization with Nearest View Synthesis from Feature Gaussian Splatting	2026	R4,R6,R7,R9	C	no	在候选附近渲染更近的视角，粗配用渲染特征，细配用图	只找到项目页	没找到	没查到	预印本	vpr_rivals_20261223
+texturelesscity2026	Using textureless, low-detailed 3D city models for visual localization	2026	R1,R6,R7 (e)	-	no	只测试：16 种匹配方法对没有纹理的城市模型	没有	没有	没写	ISPRS Archives 2026	sota_2026_20261223
+tfa2026	Calibrating Retrieval Geometry: Reliability-Guided Training-Free Aggregation for Visual Place Recognition	2026	T,R3	B	yes	不训练，只看地图图像的统计来选汇总方式；测过航拍	没找到自己的	不需要	没查到	预印本	vpr_rivals_20261223
+uniloop2026	UniLoop: Unified Loop Closure Detection from Retrieval to Geometric Verification and Relative Pose Estimation	2026	T,R3,R9,R10	B	yes	一个 MASt3R 主干同时搜图、核对、给相对位姿	没找到	没找到	没查到	预印本	vpr_rivals_20261223
+weiad2026	Faster or Stronger: Towards Flexible Visual Place Recognition via Weighted Aggregation and Token Pruning	2026	T,R3	B	no	给各类特征加权，并提前丢掉不重要的小块来加速	只找到项目页	没找到	没查到	预印本	vpr_rivals_20261223
+aceg2025	ACE-G: Improving Generalization of Scene Coordinate Regression Through Query Pre-Training	2025	T,R4,R7	D	no	网络先在许多场景上预训练，新地方只学一份场景码	有	有	非商用	没查	sota_2026_20261223
+d2vpr2025	D2-VPR: A Parameter-efficient Visual-foundation-model-based Visual Place Recognition Method via Knowledge Distillation and Deformable Aggregation	2025	T,R3	B	no	用大模型教小模型，汇总的取样位置可以移动	有	有	没写	没查	vpr_rivals_20261223
+dsformer2025	DSFormer: A Dual-Scale Cross-Learning Transformer for Visual Place Recognition	2025	T,R3	B	no	两种尺度的特征互相参考，并重新划分训练图	论文给的地址打不开	没找到	没查到	没查	vpr_rivals_20261223
+effovpr2025	EffoVPR: Effective Foundation Model Utilization for Visual Place Recognition	2025	T,R3,R10	B	no	直接用 DINOv2 的总代号当向量，再用注意力特征重排	没找到	没找到	没查到	没查	vpr_rivals_20261223
+fol2025	Focus on Local: Finding Reliable Discriminative Regions for Visual Place Recognition	2025	T,R3,R10	B	no	学出哪些区域可靠，搜图和重排都只看这些区域	有	有	Apache-2.0	没查	vpr_rivals_20261223
+geodesc2025	Robust Scene Coordinate Regression via Geometrically-Consistent Global Descriptors	2025	T,R3	D	no	每个场景学一个整图向量，只让真正共视的图相近	论文给的地址打不开	没找到	没查到	没查	vpr_rivals_20261223
+image2025	Towards Implicit Aggregation: Robust Image Representation for Place Recognition in the Transformer Era	2025	T,R3	B	no	不要单独的汇总层，在网络里加几个代号来收集信息	论文给了地址，没有查	没有查	没查到	没查	vpr_rivals_20261223
+lased2025	Visual Place Recognition for Large-Scale UAV Applications	2025	T,R3	B	no	一百万张高空正射图训练，网络对旋转不敏感	论文给的地址打不开	没找到	没查到	没查	vpr_rivals_20261223
+pairvpr2025	Pair-VPR: Place-Aware Pre-Training and Contrastive Pair Classification for Visual Place Recognition With Vision Transformers	2025	T,R3,R10	B	no	同一网络先搜图，再判断两张图是不是同一地点	只找到项目页	没找到	没查到	没查	vpr_rivals_20261223
+qaa2025	Query-Based Adaptive Aggregation for Multi-Dataset Joint Training Toward Universal Visual Place Recognition	2025	T,R3	B	no	用学出来的提问当参照，适合多数据集一起训练	只找到项目页	没找到	没查到	没查	vpr_rivals_20261223
+sage2025	SAGE: Spatial-visual Adaptive Graph Exploration for Efficient Visual Place Recognition	2025	T,R3	B	no	训练时每轮重画地点关系图，专挑难样本；测试时参考同批图	有	有	MIT	ICLR 2026	vpr_rivals_20261223
+scicevpr2025	SciceVPR: Stable Cross-Image Correlation Enhanced Model for Visual Place Recognition	2025	T,R3	B	no	让只看一张图的网络，学会看多张图的网络的稳定特征	有	有	没写	没查	vpr_rivals_20261223
+selavprpp2025	SelaVPR++: Towards Seamless Adaptation of Foundation Models for Efficient Place Recognition	2025	T,R3,R10	B	no	主干不动，只训练旁路；先用二进制短码搜，再用长向量重排	有	有	MIT	没查	vpr_rivals_20261223
+sliceloc2025	Cross-View Localization via Redundant Sliced Observations and A-Contrario Validation	2025	R9,R10	F	no	把全景切成几片各自定位，看几片是否一致再接受	有	有	Apache-2.0	没查	sota_2026_20261223
+structureless2025	A Guide to Structureless Visual Localization	2025	R4,R7,R8,R9 (e)	-	no	只测试：比较四类不建三维地图的定位方法	没有	不需要	没写	没查	sota_2026_20261223
+superplace2025	SuperPlace: The Renaissance of Classical Feature Aggregation for Visual Place Recognition in the Era of Foundation Models	2025	T,R3	B	no	把四个数据集的标签对齐后一起训练，用回简单的汇总	没找到	没找到	没查到	没查	vpr_rivals_20261223
+testtime2025	The Overlooked Value of Test-Time Reference Sets in Visual Place Recognition	2025	T	B	no	出发前用地图自己的照片再微调一次	没找到	没找到	没查到	没查	vpr_rivals_20261223
+tetra2025	TeTRA-VPR: A Ternary Transformer Approach for Compact Visual Place Recognition	2025	T,R3,R4	B	no	把网络压到 2 比特、向量压到 1 比特，省内存	没找到	没找到	没查到	没查	vpr_rivals_20261223
+unipr3d2025	UniPR-3D: Towards Universal Visual Place Recognition with Visual Geometry Grounded Transformer	2025	T,R3	B	no	主干换成会看三维的 VGGT，单张或一段图都能用	有	有	没写	没查	vpr_rivals_20261223
+aerialsurvey2024	Visual place recognition for aerial imagery: A survey	2024	R3,R5,R10 (e)	-	no	只测试：七种检索和三种重排，航拍对卫星图	有	用各家原来的	Apache-2.0	没查	vpr_rivals_20261223
+boq2024	BoQ: a place is worth a bag of learnable queries	2024	T,R3	B	yes	用一组学出来的“提问”去图里取信息，合成一个向量	有	有	MIT	CVPR 2024	vpr_rivals_20261223
+segvlad2024	Revisit Anything: Visual Place Recognition via Image Segment Retrieval	2024	R3,R4,R5	B	no	把图切成多个物体片段，按片段搜，再合成整图得分	有	不需要	BSD-3	没查	vpr_rivals_20261223
+supervlad2024	SuperVLAD: Compact and Robust Image Descriptors for Visual Place Recognition	2024	T,R3	B	no	去掉 VLAD 的聚类中心，只要几类，向量更短	有	有	MIT	没查	vpr_rivals_20261223
+vladbuff2024	VLAD-BuFF: Burst-Aware Fast Feature Aggregation for Visual Place Recognition	2024	T,R3	B	no	压低重复出现的特征的分量，并先降维来加速	有	有	GPL-3.0	没查	vpr_rivals_20261223
