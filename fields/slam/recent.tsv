@@ -30,3 +30,62 @@ tapnextpp2026	TAPNext++: What's Next for Tracking Any Point (TAP)?	2026	S5,S6,SN
 cowtracker22026	CoWTracker2: Motion-Aware Sparse Point Tracking by Warping	2026	S5,S6	E	no	跟少数点时借用周围的点，不再算整张图	有	有	非商用	预印本
 trackon22025	Track-On2: Enhancing Online Point Tracking with Memory	2025	S5,S6,SN	E	no	逐帧跟点，每个点带一份可加长的外观记忆	有	有	MIT	T-PAMI 版式的 arXiv 稿
 alltracker2025	AllTracker: Efficient Dense Point Tracking at High Resolution	2025	S5,S6	E	no	一次跟所有像素，当成多帧光流来算	有	有	MIT	ICCV 2025（据别文引用）
+w12096	Low-Rate Cross-View Map Updates for Drift-Bounded Fixed-Wing VIO in GNSS-Denied Missions	2026	S3,S7	-	no	定翼机里程计，偶尔用正射图修正，四道门槛全过才用	没有	没查	没写	没查
+w12070	Experimentation of an Integrated Vision-Aided Inertial Navigation System with Orthophoto Matching on a Fixed-Wing UAV	2026	S3,S7	-	no	老式视觉惯导加正射图互相关，并检验自报误差	没有	没查	没写	没查
+w12045	CLARA: Cross-View Landmark Acquisition, Retrieval, and Anchoring as an Edge-Deployed Visual Trigger for Loosely Coupled UAV Navigation	2026	-	-	no	只核对航线上该出现的那栋楼：接受、拒绝或没有	有	segmentation weights in the repository	Apache-2.0	没查
+w04049	Real-Time UAV Navigation Using Machine Learning, Satellite Images, and Continuously Operating High-Speed Cameras with Enhanced Image Matching and Robust Feature Tracking	2026	S5,S7	-	no	只用相机：配卫星图，中间靠跟踪点	没有	没查	没写	没查
+w12018	Adaptive UAV Visual Localisation Based on Improved Gradient-Damping Newton Method	2026	-	-	no	视线和高程网格求交，用带阻尼的牛顿法；只有仿真	没有	没查	没写	没查
+w00351	SCAR: Satellite Imagery-Based Calibration for Aerial Recordings	2026	S0	-	no	用普通飞行对正射图和高程重标相机与安装角	有	none needed	MIT	没查
+w03340	Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing	2026	S2,S3,S7	-	no	竞速机：全部可见的门合起来解一次位姿，再滤波	没有	没查	没写	没查
+w06074	Drift-Corrected Monocular VIO and Perception-Aware Planning for Autonomous Drone Racing	2025	S3,S7	-	no	竞速机：用门的位置在滤波器里修正里程计	没有	没查	没写	没查
+w03463	Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map	2026	S9,S12	-	no	把视频变成关键帧图，新飞行靠匹配接上去	地址打不开或没写清	没查	没写	没查
+w00370	Sparse Anchors for Visual Multi-Session Registration in Changing Environments	2026	-	-	no	新的一趟整体接到旧高斯地图，互相不一致就拒绝	承诺	没查	没写	没查
+w13158	Multi-cam Multi-map Visual Inertial Localization: System, Validation and Dataset	2026	SM,S2,S7	-	no	在一张或几张旧地图里跟踪的滤波器，两点就能起步	地址打不开或没写清	none needed	没写	没查
+w06948	NeRF-VIO: Map-Based Visual-Inertial Odometry with Initialization Leveraging Neural Radiance Fields	2025	SM,S2,S4,S7	-	no	滤波里程计再加上 NeRF 渲染图的观测	没有	没查	没写	没查
+w00250	MoM: Metric World Mapping on Maps	2026	SM,S11,S13	-	no	"网络把小段地图放到街道图上，也可以说""放不下"""	没有	没查	没写	没查
+w13225	OMCL: Open-Vocabulary Monte Carlo Localization	2026	SM,S7	-	no	粒子滤波，对照存着语言特征的地图	有	没查	没写	没查
+w14635	Optical Coastal GNSS-Denied Navigation for Reduction in AUV Underwater Navigation Error	2026	-	-	no	船靠海岸线轮廓在航拍图上定位	没有	没查	没写	没查
+w13802	Visual SLAM with DEM Anchoring for Long-Range Lunar Surface Navigation	2026	SM,S13	-	no	月球车 SLAM，把高程图的高度和坡向当约束	没有	没查	没写	没查
+w12883	GroundSLAM: A Robust Visual SLAM System for Warehouse Robots Using Ground Textures	2026	SM,S5,S7,S12	-	no	看地面的相机用图像相关求运动，不要特征点	有	none needed	GPL-3.0	没查
+w03645	One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens	2026	S2,S11	-	no	不用标定也能起步的学习式惯导里程计	承诺	coming soon	BSD	没查
+w06987	Observability Investigation for Rotational Calibration of (Global-pose aided) VIO under Straight Line Motion	2025	S11	-	no	证明直线飞行时安装角至少一个方向定不出来	没有	没查	没写	没查
+w02369	Galilean Robots, Aristotelian Sensors: Joint Spatiotemporal Trajectory Estimation and Extrinsic Calibration	2026	S0,S11	-	no	轨迹、安装角和时差一起估，时钟漂了也行	承诺	none needed	没写	没查
+w05340	Visual-Inertial Odometry for Ground Robots with Dynamic Camera-IMU Extrinsic Calibration	2026	S2,S11	-	no	行驶中估会动的相机支架的两个角	没有	没查	没写	没查
+w04066	RECALL: Real-Time Recalibration of Multi-Camera Rigs via Learned OEM-Anchored Residuals	2026	S0	-	no	看一次已知物体，就把多相机标定找回来	地址打不开或没写清	没查	没写	没查
+w02132	F2 SLAM: Turning Feed-Forward Geometry into Persistent Factors for SLAM	2026	S6,S11	-	no	把大模型的输出变成 SLAM 里带权重的约束	没有	没查	没写	没查
+w02818	InFlux++: Real and Synthetic Data for Estimating Dynamic Camera Intrinsics	2026	-	-	no	只测试：焦距会变的视频数据集	有	data on Hugging Face	BSD-3-Clause, data CC BY 4.0 (paper)	没查
+w00197	Keep It CALM: Toward Calibration-Free Kilometer-Level SLAM with Visual Geometry Foundation Models via an Assistant Eye	2026	S11,S13	-	no	多加一只固定间距的相机来定尺度，边走边找内参	承诺	没查	没写	没查
+w00126	FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances	2026	S6,S7,S2	-	no	给冻结的大模型加小头，输出相对位姿的完整误差	承诺	promised	没写	没查
+w03437	MUSE: Multimodal Uncertainty Quantification of State Estimation	2026	S7,S8	-	no	网络在旁边看里程计，给出它的误差大小	有	v1 checkpoint named in the README	没写	没查
+w00146	GeoCond: A Conditioning-Aware Reliability Adapter for Feed-Forward 3D Reconstruction	2026	S6,S7	-	no	小网络判断大模型给的相对位姿能信几分	没有	没查	没写	没查
+w00098	Eco3R: Pinned-Key Inference for Efficient and Streamable Feed-Forward 3D Reconstruction from Long Videos	2026	S8,S9,SN	-	no	新图只看 31 张固定旧图，并用注意力报警	没有	没查	没写	没查
+w02736	Human-in-the-Loop Neuro-Symbolic Drift Anticipation for Reliable Visual SLAM	2026	S8	-	no	把人的提醒变成规则，提前预警漂移；只是概念	没有	没查	没写	没查
+w16404	A Framework for Integrity Monitoring for Positioning Through Graph-Based SLAM Optimization	2026	S6,S7	-	no	给带卫星定位的 SLAM 查完好性：几种运动猜测选一个	没有	没查	没写	没查
+w06020	Detection and Recovery of Adversarial Slow-Pose Drift in Offloaded Visual-Inertial Odometry	2025	S8	-	no	发现外部服务器送来的假位姿并丢掉	有	没查	没写	没查
+w03505	Noctif3R: Feed-Forward Monocular Real-Time SLAM for Photon-Limited Scenes on Embedded Hardware	2026	S5,S8	-	no	近乎全黑的 SLAM，看不清就说跟丢，不硬编轨迹	没有	没查	没写	没查
+w03349	MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments	2026	S5,S7	-	no	森林里的逐帧里程计，尺度由网络学出	没有	没查	没写	没查
+w01019	AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video	2026	S6,S11	-	no	农田航拍分段重建，不可靠的连接降权	承诺	没查	没写	没查
+w02357	G3AR: Graph-Guided Neural Visual Geometry for Scalable Multi-Sequence Aerial Registration	2026	S9,S13	-	no	几千张航拍图分块重建，沿核对过的重叠树拼接	没有	没查	没写	没查
+w03160	Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery	2026	S10	-	no	超大航拍图切块做前馈重建	承诺	not given out, only the base network of others	non-commercial	没查
+w02123	Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback	2026	S0	-	no	快门时间错看起来和主点偏一样，没有地面点分不开	承诺	none needed	没写	没查
+w18340	Assessment of Radial Distortion Parameter Variability in Airborne Photogrammetry: Implications for Atmospheric Refraction	2026	S0	-	no	只测试：平差出的径向畸变随航高变化	没有	没查	没写	没查
+w13427	RGB and near-infrared aerial imagery dataset of a forested area with RTK-referenced UAV trajectories for visual SLAM and multispectral navigation development and benchmarking	2026	-	-	no	只测试：森林上空的彩色和近红外无人机数据	没有	没查	没写	没查
+w02273	ForVis: An In-Field Dataset and Benchmark for VIO Using Under-Canopy UAV Flights in Forests	2026	-	-	no	只测试：七个惯导里程计飞十二段森林	没有	没查	没写	没查
+w00448	When pose graphs are not enough: a failure analysis of pose-graph-based camera estimation for Gaussian splatting	2026	S11,S13	-	no	失败报告：只用位姿图、不优化三维点，赶不上 COLMAP	没有	没查	没写	没查
+w14214	Camera-based Odometry in Proximity Flight Under Adverse Visual Factors	2026	-	-	no	只测试：脏镜头、眩光、烟雾对惯导里程计的影响	没有	没查	没写	没查
+w00083	DL-VINS-Factory: A Modular Framework for Learned Visual Front-Ends in Visual-Inertial SLAM	2026	S5,S9,S12	-	no	可换前端的惯导 SLAM，比较各种特征在机上的表现	有	yes, with a data set on Hugging Face	GPL-3.0	没查
+w02756	HyVGGT-VO: Hybrid Dense Visual Odometry With Classical VO and Feed-Forward Model	2026	S5,S7,S8,S11	-	no	平时跟点，存活不到八成才请大网络补上	有	uses VGGT	MIT	没查
+w02884	Jetson-ORB-SLAM3: Accuracy-Preserving GPU Implementation for Edge Computing Devices	2026	S5,S12	-	no	ORB-SLAM3 的前端搬到机上 GPU，精度不变	有	没查	GPL-3.0	没查
+w02953	LBDU-VIO: Learned Bias Dynamics and Uncertainty for Visual-Inertial Odometry with Unreliable Vision	2026	S3,S7	-	no	学惯导偏差和噪声，断图十秒仍能推算	没有	没查	没写	没查
+w13016	LC-MSCKF: Hybrid Learned and Innovation-Feedback Covariance Calibration for Visual-Inertial Odometry	2026	S6,S7	-	no	观测的权重由小网络和上次更新的意外程度决定	没有	没查	没写	没查
+w03331	MomentBA: Second-order Spatial Moments for Anisotropic Correspondence Uncertainty in Differentiable Bundle Adjustment	2026	S6,S11	-	no	从相似度峰的形状算出每个点对各方向的误差	没有	没查	没写	没查
+w03799	PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry	2026	S3,S7	-	no	循环网络里明写速度、重力和偏差，能撑短时黑屏	没有	没查	没写	没查
+w03926	ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors	2026	S2,S10,S13	-	no	用惯导里程计的点把大模型的小段地图拉正	没有	没查	没写	没查
+w00300	RASR: Range-Aware Scale Recovery for Metric UAV Navigation	2026	S2	-	no	给冻结的 MASt3R 加随距离变的尺度修正	有	yes	MIT	没查
+w00304	Real-Time Thermal-Inertial Odometry on Embedded Hardware for High-Speed GPS-Denied Flight	2026	S1,S5,S11	-	no	热像加惯导，每秒 30 米高速飞行	没有	没查	没写	没查
+w05283	VI3: Grounding Pretrained 3D Foundation Models with Inertial Cues	2026	S2	-	no	用惯导给大模型的重建定尺度和重力方向	有	uses VGGT and VGGT-Omega	Apache-2.0	没查
+w06158	Efficient and Accurate Downfacing Visual Inertial Odometry	2025	S5,S7	-	no	朝下看的里程计，跑在毫瓦级芯片上	有	没查	MIT	没查
+w06490	HDVIO2.0: Wind and Disturbance Estimation with Hybrid Dynamics VIO	2025	S3,S11	-	no	把推力和学到的机体模型当第三种观测，并估风	有	yes	GPL-3.0 (README)	没查
+w07002	OKVIS2-X: Open Keyframe-Based Visual-Inertial SLAM Configurable With Dense Depth or LiDAR, and GNSS	2025	S11,S12,S13	-	no	可接深度、激光和卫星定位的开源 SLAM，飞行中微调安装角	有	yes	BSD	没查
+w14659	PiLoT v2: Pixel-to-Orthogonal Map Registration for Free-View UAV Geo-Localization	2026	S3,S7	-	no	对正射图加高程跟踪，重力和测距按权重进求解	没有	没查	没写	没查
+w16696	Gyroscope-Guided Optimal Transport for SuperGlue: A Training-Free Epipolar-Arc Prior	2026	S3,S5	-	no	把陀螺转角放进匹配打分，不用训练	承诺	none needed	没写	没查

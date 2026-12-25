@@ -29,3 +29,37 @@ uavvomatch2026	Evaluation of Image Matching Methods for Visual Odometry on UAVs	
 matchercompass2026	MatcherCompass: A Deployment-Aware Benchmark to Guide Image Matcher Selection in the Wild	2026	M5,M8	-	no	只测试：九种匹配法在四种显卡上的速度和精度	网页在，没找到仓库	不需要	没写
 aerialblocks2025	An Evaluation of DUSt3R/MASt3R/VGGT 3D Reconstruction on Photogrammetric Aerial Blocks	2025	M11,M12	-	no	只测试：航拍图上的 DUSt3R、MASt3R 和 VGGT	没有	不需要	没写
 glue2025	To Glue or Not to Glue? Classical vs Learned Image Matching for Mobile Mapping Cameras to Textured Semantic 3D Building Models	2025	M3,M5,M8,M12	-	no	只测试：照片直接配城市模型的墙面贴图	有	不需要	CC-BY-NC
+w08052	Cross-view Image-to-Point Cloud Localisation in Urban Scenarios	2026	M2	-	no	街景照片配机载激光点渲染图；贴近地面渲染更好	有	没查	没写
+w08565	Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas	2026	MD,MT,M6	-	no	山景照片配高程图渲染的全景，求朝向和视场	有	on the project page	没写
+w08814	SREF: Semantics-Refined Feature Extraction for Long-Term Visual Localization	2026	M3,M5	-	no	按细分类别挑特征点，压掉会动的东西	没有	没查	没写
+w15002	BevSplat: Resolving Height Ambiguity via Feature-Based Gaussian Primitives for Weakly-Supervised Cross-View Localization	2025	M2,M11	-	no	用高斯点把地面图转成俯视图，不假设地面平	有	on Drive	non-commercial by README
+w00335	Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search	2026	M2,M6,M10	-	no	夜间热像对卫星图，试几个朝向取最有把握的	承诺	promised	没写
+w00383	Structure-Aware Matching for Robust UAV Thermal-to-Satellite Geo-Localization	2026	M5	-	no	夜间热像检索：加强边缘和低频	有	named in the repository	没写
+w00023	ARC-Loc: Leveraging Azimuthal Ray Convergence as a Geometric Cue for Direct Cross-View Localization	2026	M7,M12	-	no	点对变成地图上的方向线，两条线交出位置	有	没查	CC BY-NC
+w14077	A Geographic Consistency-Constrained Cross-Modal Super-Resolution Matching Method for UAV Geo-Localization	2026	M2,M7,M9,M12	-	no	先把卫星图翻成热像的样子再匹配	没有	没查	没写
+w17818	Infrared thermography and 3D-data fusion for architectural heritage	2026	M6	-	no	只测试：热像和可见光在建筑上一起平差	没有	没查	没写
+w17511	Bi-Level Meta-Learning for Reliable Remote Sensing Image Registration	2026	MT,M10	-	no	用少量核对过的图对学会该信哪些匹配	没有	没查	没写
+w08663	Relative Pose and Shift from a Single Affine Correspondence and Monodepth	2026	M12	-	no	一个仿射点对加单图深度，就能解相对位姿	承诺	none needed	没写
+w10294	GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models	2026	M6,M12	-	no	小卫星图无姿态校正；山地高度设零误差大增	没有	没查	没写
+w10570	MFilter: Pair-Conditioned Keypoint Matchability for Lightweight Sparse Matching	2026	M10	-	no	给每个候选点对打分：这一对图里能不能配	没有	没查	没写
+w08824	SteinPnP: Non-Parametric Uncertainty Quantification in the Perspective-N-Point Problem	2026	M12	-	no	求位姿时给出整个分布，平面上能看到两个解	没有	没查	没写
+w10337	Hierarchical Fourier–Mellin Phase-Correlation Matching for UAV Vision-Based Sensing: Independent Geometric Validation and Relative Orientation	2026	M6,M8	-	no	不用网络，分块相位相关，没有支持的块丢掉	没有	没查	没写
+w17719	From Qualitative to Quantitative: Geometric Degeneracy and Algebraic Conditioning in Minimal Pose Estimation	2026	M12	-	no	说明三点求位姿何时不稳，并给出快解法	有	none needed	没写
+w15702	PnP*: A certifiable solver for Perspective-n-Point	2026	M12	-	no	能证明答案最优的求位姿解法，但很慢	有	none needed	MIT
+w15798	Robust Local Optimization Done Right	2026	M12	-	no	拆开看抽样求解里的精修：门槛宁大勿小	没有	没查	没写
+w16696	Gyroscope-Guided Optimal Transport for SuperGlue: A Training-Free Epipolar-Arc Prior	2026	M7,M8	-	no	把陀螺转角放进匹配打分，不用训练	承诺	none needed	没写
+w04254	Robust structure from motion for aerial-ground images via detector-free feature matching and multi-view track refinement	2026	M4,M6,M9	-	no	航拍配地面、能抗旋转的匹配，并修补点轨迹	没有	没查	没写
+w14844	Stress-Testing Attention-Based Feature Matchers Under Progressive Image Degradation	2026	-	-	no	只测试：匹配网络随压缩、噪声、模糊变差多少	没有	没查	没写
+w02450	GeoBlur: Epipolar Geometry Estimation from a Single Motion-Blurred Image	2026	M12	-	no	从一张糊图反推曝光时相机怎样动	地址打不开或没写清	没查	没写
+w05409	What VGGT Knows About Overlap: Probing Geometric Foundation Models for Co-Visibility	2026	M1,M10	-	no	从冻结的 VGGT 读出两张图是否看到同一处	地址打不开或没写清	没查	没写
+w00419	VGA: Empowering Aerial-Ground Localization by Visual Geometry Alignment	2026	M2,M6,M11,M12	-	no	航拍配地面，把图中读出的重力当附加约束	没有	没查	没写
+w00452	X$^2$Localizer: Cross-grained Alignment for Progressive Cross-view Video Geo-localization	2026	-	-	no	地面视频在航拍图里边看边搜	有	on Drive	MIT
+w08480	MTA-Dataset: Multiple-Tilt-Angle Dataset for UAV–Satellite Image Matching	2026	MD,M2	-	no	只测试：各种倾角的无人机图配卫星图	只有数据	none	MIT
+w17371	A Geometry-Induced Lower Bound for Plane-Based Image Registration Error in High-Resolution Satellite Imagery	2026	M12	-	no	用平面配准时，高出平面的点至少偏多少	没有	没查	没写
+w17442	AI-Based Camera Pose Estimation on Mixed Aerial and Ground Images: A Comparative Study	2026	M6	-	no	只测试：一栋楼的空地联合重建	没有	没查	没写
+w10935	Rolling Shutter Relative Pose Estimation Made Practical	2026	M12	-	no	卷帘快门的相对位姿，只要七个仿射点对	有	none needed	MIT
+w15179	Certify or Abstain: Exact Homography Certificates via Constrained Matrix Zonotopes	2026	M10,M12	-	no	给单应变换一个误差上限，给不出就弃权	没有	没查	没写
+w17540	Characterizing Correspondence Coverage Collapse in UAV RGB–TIR Registration	2026	M10,M12	-	no	匹配点挤在一处时，自身误差小而别处偏	没有	没查	没写
+w15338	Evaluation of Recent AI-based Point Matching Algorithms Applied on Aerial Images	2026	M2,M6	-	no	只测试：航片先大致拉平再配，成功率大增	没有	没查	没写
+w17803	Image registration from a UAV camera in geographic coordinates with projective distortion compensation	2026	M2,M12	-	no	用惯导姿态把帧拉平朝北，再在地图坐标里拼	没有	没查	没写
+w10740	PAST: Physical-Persistence-Aware Structural Matching Across Time	2026	M10	-	no	判断每个点对的地方灾后还是不是原样	地址打不开或没写清	on request	没写

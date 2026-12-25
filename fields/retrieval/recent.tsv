@@ -63,3 +63,66 @@ boq2024	BoQ: a place is worth a bag of learnable queries	2024	T,R3	B	yes	用一�
 segvlad2024	Revisit Anything: Visual Place Recognition via Image Segment Retrieval	2024	R3,R4,R5	B	no	把图切成多个物体片段，按片段搜，再合成整图得分	有	不需要	BSD-3	没查	vpr_rivals_20261223
 supervlad2024	SuperVLAD: Compact and Robust Image Descriptors for Visual Place Recognition	2024	T,R3	B	no	去掉 VLAD 的聚类中心，只要几类，向量更短	有	有	MIT	没查	vpr_rivals_20261223
 vladbuff2024	VLAD-BuFF: Burst-Aware Fast Feature Aggregation for Visual Place Recognition	2024	T,R3	B	no	压低重复出现的特征的分量，并先降维来加速	有	有	GPL-3.0	没查	vpr_rivals_20261223
+w12096	Low-Rate Cross-View Map Updates for Drift-Bounded Fixed-Wing VIO in GNSS-Denied Missions	2026	R7,R10	-	no	定翼机里程计，偶尔用正射图修正，四道门槛全过才用	没有	没查	没写	没查	missed_recent_works_20261225
+w12070	Experimentation of an Integrated Vision-Aided Inertial Navigation System with Orthophoto Matching on a Fixed-Wing UAV	2026	R7,R10	-	no	老式视觉惯导加正射图互相关，并检验自报误差	没有	没查	没写	没查	missed_recent_works_20261225
+w12045	CLARA: Cross-View Landmark Acquisition, Retrieval, and Anchoring as an Edge-Deployed Visual Trigger for Loosely Coupled UAV Navigation	2026	R4,R7,R10	-	no	只核对航线上该出现的那栋楼：接受、拒绝或没有	有	segmentation weights in the repository	Apache-2.0	没查	missed_recent_works_20261225
+w04049	Real-Time UAV Navigation Using Machine Learning, Satellite Images, and Continuously Operating High-Speed Cameras with Enhanced Image Matching and Robust Feature Tracking	2026	R2,R7	-	no	只用相机：配卫星图，中间靠跟踪点	没有	没查	没写	没查	missed_recent_works_20261225
+w12018	Adaptive UAV Visual Localisation Based on Improved Gradient-Damping Newton Method	2026	R8,R9	-	no	视线和高程网格求交，用带阻尼的牛顿法；只有仿真	没有	没查	没写	没查	missed_recent_works_20261225
+w03340	Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing	2026	R9,R10	-	no	竞速机：全部可见的门合起来解一次位姿，再滤波	没有	没查	没写	没查	missed_recent_works_20261225
+w06074	Drift-Corrected Monocular VIO and Perception-Aware Planning for Autonomous Drone Racing	2025	R9	-	no	竞速机：用门的位置在滤波器里修正里程计	没有	没查	没写	没查	missed_recent_works_20261225
+w03463	Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map	2026	R7,RS	-	no	把视频变成关键帧图，新飞行靠匹配接上去	地址打不开或没写清	没查	没写	没查	missed_recent_works_20261225
+w00370	Sparse Anchors for Visual Multi-Session Registration in Changing Environments	2026	R5,R7,R10,RS	-	no	新的一趟整体接到旧高斯地图，互相不一致就拒绝	承诺	没查	没写	没查	missed_recent_works_20261225
+w13158	Multi-cam Multi-map Visual Inertial Localization: System, Validation and Dataset	2026	R9	-	no	在一张或几张旧地图里跟踪的滤波器，两点就能起步	地址打不开或没写清	none needed	没写	没查	missed_recent_works_20261225
+w06948	NeRF-VIO: Map-Based Visual-Inertial Odometry with Initialization Leveraging Neural Radiance Fields	2025	RV	-	no	滤波里程计再加上 NeRF 渲染图的观测	没有	没查	没写	没查	missed_recent_works_20261225
+w00250	MoM: Metric World Mapping on Maps	2026	R1,R7,R10	-	no	"网络把小段地图放到街道图上，也可以说""放不下"""	没有	没查	没写	没查	missed_recent_works_20261225
+w13225	OMCL: Open-Vocabulary Monte Carlo Localization	2026	R3,R4,R9	-	no	粒子滤波，对照存着语言特征的地图	有	没查	没写	没查	missed_recent_works_20261225
+w14635	Optical Coastal GNSS-Denied Navigation for Reduction in AUV Underwater Navigation Error	2026	R1,R7,R9	-	no	船靠海岸线轮廓在航拍图上定位	没有	没查	没写	没查	missed_recent_works_20261225
+w00300	RASR: Range-Aware Scale Recovery for Metric UAV Navigation	2026	R9	-	no	给冻结的 MASt3R 加随距离变的尺度修正	有	yes	MIT	没查	missed_recent_works_20261225
+w08107	DINO-GFESM: Cross-View Geolocalization via Semantic-Gated Fusion and Local Energy-Sorted Mamba	2027	R3	-	no	检索网络：大模型加适配层；没有米级误差	没有	没查	没写	没查	missed_recent_works_20261225
+w10723	Overcoming Metadata Constraints in Global Geometric Correction for CubeSats Using Transformer-Based AI Matching	2026	R7,R8,R9,R10	-	no	小卫星图对 Sentinel-2 校正，弱约束撑住没匹配的地方	没有	没查	没写	没查	missed_recent_works_20261225
+w00365	SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps	2026	R8,R9	-	no	航拍图和卫星图一起重建，给卫星像素估高度	承诺	promised	没写	没查	missed_recent_works_20261225
+w14571	Method for matching invariant representations of the terrain in the UAV navigation system	2026	R7	-	no	把带类别的物体连成图来配；只有合成例子	没有	没查	没写	没查	missed_recent_works_20261225
+w08700	RigidAnchor: Cross-View Geo-Localization for UAV via Iterative Planar Rigid Alignment	2026	R7,R9	-	no	朝下的图在卫星图上一步步平移旋转到位	承诺	not yet	MIT	没查	missed_recent_works_20261225
+w14316	Direction-Robust UAV–Satellite Cross-View Geo-Localization via Spatial Adaptive Alignment and Circular Adjacent-Direction Gated Interaction	2026	R3	-	no	检索网络：按方向分块比较	没有	没查	没写	没查	missed_recent_works_20261225
+w14704	Reference-Based Exterior Orientation of Non-Metric Oblique Aerial Imagery with Reliability Screening and Multi-Frame Recovery	2026	R4,R7,R8,R9,R10,RS	-	no	斜视图对正射图求位姿，再用学出的误差预测筛选	没有	没查	没写	没查	missed_recent_works_20261225
+w14712	RENDER-AND-COMPARE GEO-REGISTRATION OF ANALOG-QUALITY UAV FRAMES FOR AUGMENTED REALITY	2026	RV,R7,R9,R10	-	no	画质很差的帧：先渲染再匹配，胜过直接配正射图	没有	没查	没写	没查	missed_recent_works_20261225
+w17258	MFAF: A multi-scale frequency attention fusion method for robust cross-view geo-localization	2026	R3	-	no	检索网络：高低频分开处理	没有	没查	没写	没查	missed_recent_works_20261225
+w14827	Spatial Structure in UAV Visual Geolocalization: Controlled Evaluation of Descriptor Pooling and Geographic Index Partitioning	2026	R4,R3	-	no	对照试验：按圆环合成和地图分区都没有好处	有	没查	MIT	没查	missed_recent_works_20261225
+w08307	Hierarchical Spatial Discrimination for UAV Geo-Localization Under Continuous-Coverage Partial Matching	2026	T,R3,R10	-	no	卫星图块只部分重叠时的检索，小头估重叠再重排	地址打不开或没写清	没查	没写	没查	missed_recent_works_20261225
+w14817	SLUG: Vision-Based UAV Self-Localization in GNSS-Denied Urban Environments	2026	T,R3	-	no	新的三种高度无人机数据和按环加权的检索网络	没有	没查	没写	没查	missed_recent_works_20261225
+w08913	UAV Visual Localization Method Based on Token-Level Local Matching Reranking and Neighborhood-Consistent Position Fusion	2026	R5	-	no	按小块匹配重排候选，再把几块中心合成位置	没有	没查	没写	没查	missed_recent_works_20261225
+w14654	PFIRNet: UAV-to-Satellite Cross-View Self-Localization via Continuous Probability Field Inference	2026	R5	-	no	把候选图块当成位置的概率，再决定留哪个峰	没有	没查	没写	没查	missed_recent_works_20261225
+w14317	Directional Spike Feature Learning with Progressive Reweighting for Energy-Efficient Cross-View Geo-Localization	2026	R3	-	no	省电的脉冲网络检索；能耗是算出来的	没有	没查	没写	没查	missed_recent_works_20261225
+w14310	DFSA: Dynamic-Feature Collaborative Optimization and Semantic-Alignment Network for UAV Cross-View Geo-Localization	2026	R3	-	no	检索网络：把小块聚成区域再对齐	没有	没查	没写	没查	missed_recent_works_20261225
+w08649	Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation	2026	R10	-	no	"重建网络加""是不是同一处""的头，多图一起判断"	没有	没查	没写	没查	missed_recent_works_20261225
+w14243	Conservative Acceptance of Skyline Place Recognition for Global Corrections in GPS-Denied UAV Navigation	2026	R10,R4	-	no	两个天际线都指同一处，且比别处高出一截才接受	有	uses a public model	MIT	没查	missed_recent_works_20261225
+w07945	Beyond Appearance: Where Forest Visual Place Recognition Actually Fails	2026	R3	-	no	只测试：森林识别为何失败；分数相加有用	没有	没查	没写	没查	missed_recent_works_20261225
+w13296	PIVOT: Map-Identity Cross-Fitting for Thermal-to-Visible Localization	2026	R7,R9	-	no	热像配可见光地图，用没参与求解的点选答案	没有	没查	没写	没查	missed_recent_works_20261225
+w14876	TRACE-Loc: Causal Trajectory-Constrained Cross-View Localization for GNSS-Denied UAVs	2026	R5,RS	-	no	用朝向、时间和速度把候选地点往前推	承诺	没查	没写	没查	missed_recent_works_20261225
+w00258	MVDG: Efficient Multi-view 3D Disambiguation on Unconstrained Real-World Images	2026	R2,R10	-	no	多张图一起判断哪些只是长得像	没有	没查	没写	没查	missed_recent_works_20261225
+w08236	From Retrieval Benchmarks to Positioning-Service Claims for Smart Cities: An Estimator-Aware Audit of Visual Place Recognition	2026	R10	-	no	审计：检索分数高不等于位置可信，门槛不能搬家	有	没查	MIT, data CC-BY-NC	没查	missed_recent_works_20261225
+w08897	TRAIL: Trajectory-Aware Visual Place Recognition Against Unordered Databases	2026	RS	-	no	一串图对无序图库，相似度和运动合成链式模型	没有	没查	没写	没查	missed_recent_works_20261225
+w00045	Breaking Déjà Vu: Independent Auditing of Visual Place Recognition Through Vision-Language Reasoning	2026	R10	-	no	检索后让看图说话的大模型判断对不对	没有	没查	没写	没查	missed_recent_works_20261225
+w00968	Adaptive Geodesic Conformal Prediction for Egocentric Camera Pose Estimation	2026	R10	-	no	给位姿画出按选定概率包含真值的范围	没有	没查	没写	没查	missed_recent_works_20261225
+w14830	Spectrum adaptive enhancement and multi-scale semantic interaction for robust cross-view geo-localization	2026	R3	-	no	检索网络：学出来的频率滤波	有	on Drive	没写	没查	missed_recent_works_20261225
+w00016	Altitude-Adaptive UAV-to-Map Image Matching for Aerial Geo-Localization	2026	RV,R3	-	no	先从频谱估高度，把图裁成地图比例再搜	有	named in the repository	AGPL-3.0	没查	missed_recent_works_20261225
+w00114	Exploiting Structure-from-Motion for Robust Vision-Based Map Matching for Aircraft Surface Movement	2026	RV,R7,R10,RS	-	no	滑行飞机：先拼地面图，再对卫星图解四个数	没有	没查	没写	没查	missed_recent_works_20261225
+w00231	LSGS-Loc: Toward Robust 3DGS-Based Visual Localization for Large-Scale UAV Scenarios	2026	R6,R9	-	no	高斯地图上精修位姿，渲染糊的地方不参加	有	没查	MIT	没查	missed_recent_works_20261225
+w00356	Seeing Across Skies and Streets: Feedforward 3D Reconstruction from Satellite, Drone, and Ground Images	2026	R8,R9	-	no	卫星、无人机、地面图一起进网络，直接给位置	没有	没查	没写	没查	missed_recent_works_20261225
+w00398	Towards lifelong aerial autonomy: Geometric memory management for continual visual place recognition in dynamic environments	2026	T,R4	-	no	固定区域不断学新飞行而不忘旧的	有	none given	AGPL-3.0	没查	missed_recent_works_20261225
+w12148	UAV Inertial Navigation Correction System Based on Deep Learning for Matching Camera Images and Satellite Imagery	2026	RV,R7	-	no	惯导位置偶尔由小网络对卫星图修正	没有	没查	没写	没查	missed_recent_works_20261225
+w00409	Unifying UAV Cross-View Geo-Localization via 3D Geometric Perception	2026	RV,R5,R9	-	no	几张航拍图搭出小三维，转成俯视图再搜	承诺	not yet	没写	没查	missed_recent_works_20261225
+w00418	VFM-Loc: Training-Free Cross-View Geo-Localization via Aligning Discriminative Visual Hierarchies	2026	R3	-	no	不训练，用线性变换把两种图的特征拉近	有	none needed	没写	没查	missed_recent_works_20261225
+w14659	PiLoT v2: Pixel-to-Orthogonal Map Registration for Free-View UAV Geo-Localization	2026	R6,R7,R8,R9	-	no	对正射图加高程跟踪，重力和测距按权重进求解	没有	没查	没写	没查	missed_recent_works_20261225
+w08727	SAG-GNN: Semantic-Aware Guided GNN for Descriptor-Free 2D-3D Matching	2026	R8	-	no	不存描述，靠类别帮助把像素配到地图点	有	on Drive	没写	没查	missed_recent_works_20261225
+w08785	SkyPin: Benchmarking Target Geo-Localization from UAV Imagery on 2.5D Maps	2026	RV,R7,R8,R9,R10	-	no	只测试：在 2.5D 地图上给地面目标定位	有	in the release	MIT	没查	missed_recent_works_20261225
+w08052	Cross-view Image-to-Point Cloud Localisation in Urban Scenarios	2026	R1,R3	-	no	街景照片配机载激光点渲染图；贴近地面渲染更好	有	没查	没写	没查	missed_recent_works_20261225
+w00335	Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search	2026	R7,R10	-	no	夜间热像对卫星图，试几个朝向取最有把握的	承诺	promised	没写	没查	missed_recent_works_20261225
+w00383	Structure-Aware Matching for Robust UAV Thermal-to-Satellite Geo-Localization	2026	R3	-	no	夜间热像检索：加强边缘和低频	有	named in the repository	没写	没查	missed_recent_works_20261225
+w14077	A Geographic Consistency-Constrained Cross-Modal Super-Resolution Matching Method for UAV Geo-Localization	2026	RV,R7	-	no	先把卫星图翻成热像的样子再匹配	没有	没查	没写	没查	missed_recent_works_20261225
+w10294	GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models	2026	R7,R8,R9	-	no	小卫星图无姿态校正；山地高度设零误差大增	没有	没查	没写	没查	missed_recent_works_20261225
+w08824	SteinPnP: Non-Parametric Uncertainty Quantification in the Perspective-N-Point Problem	2026	R9,R10	-	no	求位姿时给出整个分布，平面上能看到两个解	没有	没查	没写	没查	missed_recent_works_20261225
+w00452	X$^2$Localizer: Cross-grained Alignment for Progressive Cross-view Video Geo-localization	2026	R3,RS	-	no	地面视频在航拍图里边看边搜	有	on Drive	MIT	没查	missed_recent_works_20261225
+w08480	MTA-Dataset: Multiple-Tilt-Angle Dataset for UAV–Satellite Image Matching	2026	RV,R7	-	no	只测试：各种倾角的无人机图配卫星图	只有数据	none	MIT	没查	missed_recent_works_20261225
+w15338	Evaluation of Recent AI-based Point Matching Algorithms Applied on Aerial Images	2026	RV,R7,R9	-	no	只测试：航片先大致拉平再配，成功率大增	没有	没查	没写	没查	missed_recent_works_20261225
+w17803	Image registration from a UAV camera in geographic coordinates with projective distortion compensation	2026	RV	-	no	用惯导姿态把帧拉平朝北，再在地图坐标里拼	没有	没查	没写	没查	missed_recent_works_20261225
