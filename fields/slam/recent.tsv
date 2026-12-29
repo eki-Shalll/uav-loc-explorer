@@ -1,91 +1,190 @@
-id	title	year	positions	branch	on_tree	sentence_zh	code	weights	licence	status_zh
-vggtslam22026	VGGT-SLAM 2.0: Real-time Dense Feed-forward Scene Reconstruction	2026	S1,S9,S10,S12,S13	F	yes	分段建图改按共用帧拼接，不再乱变形；用网络内部一层核对回环	有	用 VGGT 的	BSD	RSS 2026（据别文引用）
-lingbotmap2026	LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction	2026	S0,S7,SN,S10	H	yes	网络逐帧给位姿和深度，旧帧只留六个小向量当记忆	有	有	Apache-2.0	预印本
-droidw2026	DROID-SLAM in the Wild	2026	S5,S6,S11,S13,SF	E	yes	给会动的像素降权，动的场景里也能算位姿	有	有	Apache-2.0	预印本
-amb3rslam2026	AMB3R-SLAM: Kilometer-scale SLAM with Hierarchical Backend	2026	S7,S9,S10,S12,S13	F	no	小网络跟踪，大网络在后面分层修正，一万帧以上仍实时	有	用 DA3 的（非商用）	Apache-2.0	预印本
-scarfslam2026	ScaRF-SLAM: Scale-Consistent Reconstruction with Feed-Forward Models and Classical Visual SLAM	2026	S7,S10,S13	F	no	位姿全由老的 SLAM 给，三维网络只建图、只对齐尺度	有	用 DA3 的（非商用）	GPL-3.0	RA-L 2026 已录用（文内注明）
-unisimslam2026	UniSim-SLAM: Feed-Forward SLAM with Unified Sim(3) Optimization	2026	S7,S10,S12,S13	F	no	两张图的跟踪和多张图的分段地图放进同一次求解	仓库只有占位页	没有	没写	预印本
-vggtmotion2026	VGGT-Motion: Motion-Aware Calibration-Free Monocular SLAM for Long-Range Consistency	2026	S9,S10,S12,S13	F	no	用光流决定在哪里分段，转弯不被切断	没有	没有	没写	预印本
-map2slam2026	Map2SLAM: From Streaming Map Prediction to Real-Time SLAM	2026	S7,S8,S9,SN,S12,S13,SF	H	yes	不改 LingBot-Map，外加回环和位姿图，还能撤回坏的一帧	有	用 LingBot-Map 的	Apache-2.0	预印本
-aimslam2026	AIM-SLAM: Dense Monocular SLAM via Adaptive and Informative Multi-View Keyframe Prioritization with Foundation Model	2026	S9,S10,S11,S12	F	no	每次挑信息最多的几张旧图交给网络，不再固定取相邻的	有	用 VGGT 的	CC-BY-NC	ICRA 2026（据别文引用）
-onthefly3r2026	On-the-Fly3R: Towards Robust Online 3D Reconstruction with Feed-Forward 3R Models for Large-Scale UAV Scenarios	2026	S8,S9,S10,S12,S13	F	no	大范围无人机照片在线重建，拼不上就换几张图重试	有	有	Apache-2.0	预印本
-rovo2026	ROVO: Robust Rotation-Only Visual Odometry for UAVs at Low and Moderate Altitudes	2026	S5,S6,S11	-	no	俯视飞行只算朝向，不算位置	只有数据和评分脚本	不需要	没写	预印本
-nadirslam2026	Evaluation of Monocular SLAM Systems on High-Altitude Nadir UAV Footage	2026	S7,S8,S11,S13 (e)	-	no	只测试：五种单目 SLAM 在 110 米以上俯视飞行的误差	没有	不需要	没写	预印本
-uavslameval2026	Robust Visual SLAM for UAV Navigation in GPS-Denied and Degraded Environments: A Multi-Paradigm Evaluation and Deployment Study	2026	S7,S8 (e)	-	no	只测试：五种方法在暗、灰、模糊的室内画面里	没有	不需要	没写	预印本
-failuredrift2026	Failure or Drift? Evaluating Monocular SLAM under Synthetic and Real-World Corruptions	2026	S8 (e)	-	no	只测试：把“跟丢”和“漂了”分开数	有	不需要	没写	预印本
-confidentlylost2026	Confidently Lost: Silent Failure and Edge Deployment of Dense Visual SLAM under Photon Starvation	2026	S6,S8	F	yes	黑暗里网络自洽反常地高，这本身可当警报	答应放	不能放（许可）	没写	预印本
-kvtracker2025	KV-Tracker: Real-Time Pose Tracking with Transformers	2025	S7,S9,SN	H	yes	把关键帧在网络里的中间结果存成地图，新帧只读它	有	用 π³ 的	非商用	预印本
-orthoslam2026	OrthoSLAM: Aerial Localization and Mapping without a Surface Model	2026	SM,S1,S2,S3,S5,S6,S8,S9,S10,S11,SP	G	yes	只有正射图、没有高程，边飞边解位姿和地面高度	有	有	BSD	预印本
-splattether2026	SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty	2026	SM,S2,S3,S4,S5,S6,S8,S11,SP,S12	G	yes	在高斯旧地图里跟踪，每个对应带学出的误差，和惯导一起解	没有	没有	没写	预印本
-unblurslam2026	Unblur-SLAM: Dense Neural SLAM for Blurry Inputs	2026	S1,S5,S8,S10,S11	-	no	先判断糊不糊，再去模糊；太糊的帧跳过	有	有	Apache-2.0	预印本
-kilogs2026	Robust and Efficient Monocular 3D Gaussian SLAM for Kilometer-Scale Outdoor Scenes	2026	S5,S7,S8,S10,S12,S13	F	no	三种算位姿的办法轮着用，点不够才叫更强的匹配网络	没有	没有	没写	预印本
-bat2026	BA-T: An Iterative Transformer for Two-View Bundle Adjustment	2026	S11	-	no	用一个反复调用的网络层模仿联合优化，不列方程	有	有	代码 Apache-2.0；权重非商用	预印本
-glideslam2026	GLidE-SLAM: GL-Accelerated Indirect-Direct Embedded SLAM	2026	S7,S8	A	yes	关键帧之间在显卡上直接对亮度，小电脑几毫秒一帧	有	不需要	GPL-3.0	预印本
-scalix2026	Scalix: Uncertainty-Aware Scale-Consistent Monocular SLAM	2026	S10,S11,S12,S13	C	no	单目深度网络给米制尺度，每帧尺度带误差，一起优化	答应放	没有	没写	预印本
-suremap2026	SURE-Map: Self-Correcting Streaming Geometric Foundation Models	2026	S6,SN,S11,S12,S13	H	yes	给 LingBot-Map 学一个“两帧对不对得上”的误差，据此修位置	有	有	Apache-2.0	预印本
-caspar2026	Caspar: CUDA Accelerator for Symbolic Programming with Adaptive Reordering	2026	S13	D	no	写出误差公式，自动生成显卡求解器	有（SymForce 里）	不需要	Apache-2.0	预印本
-instantsfm2025	InstantSfM: Towards GPU-Native SfM for the Deep Learning Era	2025	S13	D	no	整套全局重建都在显卡上解，可加深度先验	有	不需要	CC-BY-NC	预印本
-uavba2025	Real-Time Bundle Adjustment for Ultra-High-Resolution UAV Imagery Using Adaptive Patch-Based Feature Tracking	2025	S1,S5,S9,S11	C	no	五千万像素航拍图不缩小，只跟几十个小块	没有	不需要	没写	预印本
-tapnextpp2026	TAPNext++: What's Next for Tracking Any Point (TAP)?	2026	S5,S6,SN	E	yes	在线跟点，用千帧长视频训练，离开画面再回来也接得上	有	有	Apache-2.0	预印本
-cowtracker22026	CoWTracker2: Motion-Aware Sparse Point Tracking by Warping	2026	S5,S6	E	no	跟少数点时借用周围的点，不再算整张图	有	有	非商用	预印本
-trackon22025	Track-On2: Enhancing Online Point Tracking with Memory	2025	S5,S6,SN	E	no	逐帧跟点，每个点带一份可加长的外观记忆	有	有	MIT	T-PAMI 版式的 arXiv 稿
-alltracker2025	AllTracker: Efficient Dense Point Tracking at High Resolution	2025	S5,S6	E	no	一次跟所有像素，当成多帧光流来算	有	有	MIT	ICCV 2025（据别文引用）
-w12096	Low-Rate Cross-View Map Updates for Drift-Bounded Fixed-Wing VIO in GNSS-Denied Missions	2026	S3,S7	-	no	定翼机里程计，偶尔用正射图修正，四道门槛全过才用	没有	没查	没写	没查
-w12070	Experimentation of an Integrated Vision-Aided Inertial Navigation System with Orthophoto Matching on a Fixed-Wing UAV	2026	S3,S7	-	no	老式视觉惯导加正射图互相关，并检验自报误差	没有	没查	没写	没查
-w12045	CLARA: Cross-View Landmark Acquisition, Retrieval, and Anchoring as an Edge-Deployed Visual Trigger for Loosely Coupled UAV Navigation	2026	-	-	no	只核对航线上该出现的那栋楼：接受、拒绝或没有	有	segmentation weights in the repository	Apache-2.0	没查
-w04049	Real-Time UAV Navigation Using Machine Learning, Satellite Images, and Continuously Operating High-Speed Cameras with Enhanced Image Matching and Robust Feature Tracking	2026	S5,S7	-	no	只用相机：配卫星图，中间靠跟踪点	没有	没查	没写	没查
-w12018	Adaptive UAV Visual Localisation Based on Improved Gradient-Damping Newton Method	2026	-	-	no	视线和高程网格求交，用带阻尼的牛顿法；只有仿真	没有	没查	没写	没查
-w00351	SCAR: Satellite Imagery-Based Calibration for Aerial Recordings	2026	S0	-	no	用普通飞行对正射图和高程重标相机与安装角	有	none needed	MIT	没查
-w03340	Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing	2026	S2,S3,S7	-	no	竞速机：全部可见的门合起来解一次位姿，再滤波	没有	没查	没写	没查
-w06074	Drift-Corrected Monocular VIO and Perception-Aware Planning for Autonomous Drone Racing	2025	S3,S7	-	no	竞速机：用门的位置在滤波器里修正里程计	没有	没查	没写	没查
-w03463	Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map	2026	S9,S12	-	no	把视频变成关键帧图，新飞行靠匹配接上去	地址打不开或没写清	没查	没写	没查
-w00370	Sparse Anchors for Visual Multi-Session Registration in Changing Environments	2026	-	-	no	新的一趟整体接到旧高斯地图，互相不一致就拒绝	承诺	没查	没写	没查
-w13158	Multi-cam Multi-map Visual Inertial Localization: System, Validation and Dataset	2026	SM,S2,S7	-	no	在一张或几张旧地图里跟踪的滤波器，两点就能起步	地址打不开或没写清	none needed	没写	没查
-w06948	NeRF-VIO: Map-Based Visual-Inertial Odometry with Initialization Leveraging Neural Radiance Fields	2025	SM,S2,S4,S7	-	no	滤波里程计再加上 NeRF 渲染图的观测	没有	没查	没写	没查
-w00250	MoM: Metric World Mapping on Maps	2026	SM,S11,S13	-	no	"网络把小段地图放到街道图上，也可以说""放不下"""	没有	没查	没写	没查
-w13225	OMCL: Open-Vocabulary Monte Carlo Localization	2026	SM,S7	-	no	粒子滤波，对照存着语言特征的地图	有	没查	没写	没查
-w14635	Optical Coastal GNSS-Denied Navigation for Reduction in AUV Underwater Navigation Error	2026	-	-	no	船靠海岸线轮廓在航拍图上定位	没有	没查	没写	没查
-w13802	Visual SLAM with DEM Anchoring for Long-Range Lunar Surface Navigation	2026	SM,S13	-	no	月球车 SLAM，把高程图的高度和坡向当约束	没有	没查	没写	没查
-w12883	GroundSLAM: A Robust Visual SLAM System for Warehouse Robots Using Ground Textures	2026	SM,S5,S7,S12	-	no	看地面的相机用图像相关求运动，不要特征点	有	none needed	GPL-3.0	没查
-w03645	One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens	2026	S2,S11	-	no	不用标定也能起步的学习式惯导里程计	承诺	coming soon	BSD	没查
-w06987	Observability Investigation for Rotational Calibration of (Global-pose aided) VIO under Straight Line Motion	2025	S11	-	no	证明直线飞行时安装角至少一个方向定不出来	没有	没查	没写	没查
-w02369	Galilean Robots, Aristotelian Sensors: Joint Spatiotemporal Trajectory Estimation and Extrinsic Calibration	2026	S0,S11	-	no	轨迹、安装角和时差一起估，时钟漂了也行	承诺	none needed	没写	没查
-w05340	Visual-Inertial Odometry for Ground Robots with Dynamic Camera-IMU Extrinsic Calibration	2026	S2,S11	-	no	行驶中估会动的相机支架的两个角	没有	没查	没写	没查
-w04066	RECALL: Real-Time Recalibration of Multi-Camera Rigs via Learned OEM-Anchored Residuals	2026	S0	-	no	看一次已知物体，就把多相机标定找回来	地址打不开或没写清	没查	没写	没查
-w02132	F2 SLAM: Turning Feed-Forward Geometry into Persistent Factors for SLAM	2026	S6,S11	-	no	把大模型的输出变成 SLAM 里带权重的约束	没有	没查	没写	没查
-w02818	InFlux++: Real and Synthetic Data for Estimating Dynamic Camera Intrinsics	2026	-	-	no	只测试：焦距会变的视频数据集	有	data on Hugging Face	BSD-3-Clause, data CC BY 4.0 (paper)	没查
-w00197	Keep It CALM: Toward Calibration-Free Kilometer-Level SLAM with Visual Geometry Foundation Models via an Assistant Eye	2026	S11,S13	-	no	多加一只固定间距的相机来定尺度，边走边找内参	承诺	没查	没写	没查
-w00126	FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances	2026	S6,S7,S2	-	no	给冻结的大模型加小头，输出相对位姿的完整误差	承诺	promised	没写	没查
-w03437	MUSE: Multimodal Uncertainty Quantification of State Estimation	2026	S7,S8	-	no	网络在旁边看里程计，给出它的误差大小	有	v1 checkpoint named in the README	没写	没查
-w00146	GeoCond: A Conditioning-Aware Reliability Adapter for Feed-Forward 3D Reconstruction	2026	S6,S7	-	no	小网络判断大模型给的相对位姿能信几分	没有	没查	没写	没查
-w00098	Eco3R: Pinned-Key Inference for Efficient and Streamable Feed-Forward 3D Reconstruction from Long Videos	2026	S8,S9,SN	-	no	新图只看 31 张固定旧图，并用注意力报警	没有	没查	没写	没查
-w02736	Human-in-the-Loop Neuro-Symbolic Drift Anticipation for Reliable Visual SLAM	2026	S8	-	no	把人的提醒变成规则，提前预警漂移；只是概念	没有	没查	没写	没查
-w16404	A Framework for Integrity Monitoring for Positioning Through Graph-Based SLAM Optimization	2026	S6,S7	-	no	给带卫星定位的 SLAM 查完好性：几种运动猜测选一个	没有	没查	没写	没查
-w06020	Detection and Recovery of Adversarial Slow-Pose Drift in Offloaded Visual-Inertial Odometry	2025	S8	-	no	发现外部服务器送来的假位姿并丢掉	有	没查	没写	没查
-w03505	Noctif3R: Feed-Forward Monocular Real-Time SLAM for Photon-Limited Scenes on Embedded Hardware	2026	S5,S8	-	no	近乎全黑的 SLAM，看不清就说跟丢，不硬编轨迹	没有	没查	没写	没查
-w03349	MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments	2026	S5,S7	-	no	森林里的逐帧里程计，尺度由网络学出	没有	没查	没写	没查
-w01019	AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video	2026	S6,S11	-	no	农田航拍分段重建，不可靠的连接降权	承诺	没查	没写	没查
-w02357	G3AR: Graph-Guided Neural Visual Geometry for Scalable Multi-Sequence Aerial Registration	2026	S9,S13	-	no	几千张航拍图分块重建，沿核对过的重叠树拼接	没有	没查	没写	没查
-w03160	Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery	2026	S10	-	no	超大航拍图切块做前馈重建	承诺	not given out, only the base network of others	non-commercial	没查
-w02123	Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback	2026	S0	-	no	快门时间错看起来和主点偏一样，没有地面点分不开	承诺	none needed	没写	没查
-w18340	Assessment of Radial Distortion Parameter Variability in Airborne Photogrammetry: Implications for Atmospheric Refraction	2026	S0	-	no	只测试：平差出的径向畸变随航高变化	没有	没查	没写	没查
-w13427	RGB and near-infrared aerial imagery dataset of a forested area with RTK-referenced UAV trajectories for visual SLAM and multispectral navigation development and benchmarking	2026	-	-	no	只测试：森林上空的彩色和近红外无人机数据	没有	没查	没写	没查
-w02273	ForVis: An In-Field Dataset and Benchmark for VIO Using Under-Canopy UAV Flights in Forests	2026	-	-	no	只测试：七个惯导里程计飞十二段森林	没有	没查	没写	没查
-w00448	When pose graphs are not enough: a failure analysis of pose-graph-based camera estimation for Gaussian splatting	2026	S11,S13	-	no	失败报告：只用位姿图、不优化三维点，赶不上 COLMAP	没有	没查	没写	没查
-w14214	Camera-based Odometry in Proximity Flight Under Adverse Visual Factors	2026	-	-	no	只测试：脏镜头、眩光、烟雾对惯导里程计的影响	没有	没查	没写	没查
-w00083	DL-VINS-Factory: A Modular Framework for Learned Visual Front-Ends in Visual-Inertial SLAM	2026	S5,S9,S12	-	no	可换前端的惯导 SLAM，比较各种特征在机上的表现	有	yes, with a data set on Hugging Face	GPL-3.0	没查
-w02756	HyVGGT-VO: Hybrid Dense Visual Odometry With Classical VO and Feed-Forward Model	2026	S5,S7,S8,S11	-	no	平时跟点，存活不到八成才请大网络补上	有	uses VGGT	MIT	没查
-w02884	Jetson-ORB-SLAM3: Accuracy-Preserving GPU Implementation for Edge Computing Devices	2026	S5,S12	-	no	ORB-SLAM3 的前端搬到机上 GPU，精度不变	有	没查	GPL-3.0	没查
-w02953	LBDU-VIO: Learned Bias Dynamics and Uncertainty for Visual-Inertial Odometry with Unreliable Vision	2026	S3,S7	-	no	学惯导偏差和噪声，断图十秒仍能推算	没有	没查	没写	没查
-w13016	LC-MSCKF: Hybrid Learned and Innovation-Feedback Covariance Calibration for Visual-Inertial Odometry	2026	S6,S7	-	no	观测的权重由小网络和上次更新的意外程度决定	没有	没查	没写	没查
-w03331	MomentBA: Second-order Spatial Moments for Anisotropic Correspondence Uncertainty in Differentiable Bundle Adjustment	2026	S6,S11	-	no	从相似度峰的形状算出每个点对各方向的误差	没有	没查	没写	没查
-w03799	PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry	2026	S3,S7	-	no	循环网络里明写速度、重力和偏差，能撑短时黑屏	没有	没查	没写	没查
-w03926	ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors	2026	S2,S10,S13	-	no	用惯导里程计的点把大模型的小段地图拉正	没有	没查	没写	没查
-w00300	RASR: Range-Aware Scale Recovery for Metric UAV Navigation	2026	S2	-	no	给冻结的 MASt3R 加随距离变的尺度修正	有	yes	MIT	没查
-w00304	Real-Time Thermal-Inertial Odometry on Embedded Hardware for High-Speed GPS-Denied Flight	2026	S1,S5,S11	-	no	热像加惯导，每秒 30 米高速飞行	没有	没查	没写	没查
-w05283	VI3: Grounding Pretrained 3D Foundation Models with Inertial Cues	2026	S2	-	no	用惯导给大模型的重建定尺度和重力方向	有	uses VGGT and VGGT-Omega	Apache-2.0	没查
-w06158	Efficient and Accurate Downfacing Visual Inertial Odometry	2025	S5,S7	-	no	朝下看的里程计，跑在毫瓦级芯片上	有	没查	MIT	没查
-w06490	HDVIO2.0: Wind and Disturbance Estimation with Hybrid Dynamics VIO	2025	S3,S11	-	no	把推力和学到的机体模型当第三种观测，并估风	有	yes	GPL-3.0 (README)	没查
-w07002	OKVIS2-X: Open Keyframe-Based Visual-Inertial SLAM Configurable With Dense Depth or LiDAR, and GNSS	2025	S11,S12,S13	-	no	可接深度、激光和卫星定位的开源 SLAM，飞行中微调安装角	有	yes	BSD	没查
-w14659	PiLoT v2: Pixel-to-Orthogonal Map Registration for Free-View UAV Geo-Localization	2026	S3,S7	-	no	对正射图加高程跟踪，重力和测距按权重进求解	没有	没查	没写	没查
-w16696	Gyroscope-Guided Optimal Transport for SuperGlue: A Training-Free Epipolar-Arc Prior	2026	S3,S5	-	no	把陀螺转角放进匹配打分，不用训练	承诺	none needed	没写	没查
+id	title	year	positions	branch	on_tree	sentence_zh	code	weights	licence	status_zh	source	review_status
+vggtslam22026	VGGT-SLAM 2.0: Real-time Dense Feed-forward Scene Reconstruction	2026	S1,S9,S10,S12,S13	F	yes	分段建图改按共用帧拼接，不再乱变形；用网络内部一层核对回环	有	用 VGGT 的	BSD	RSS 2026（据别文引用）		
+lingbotmap2026	LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction	2026	S0,S7,SN,S10	H	yes	网络逐帧给位姿和深度，旧帧只留六个小向量当记忆	有	有	Apache-2.0	预印本		
+droidw2026	DROID-SLAM in the Wild	2026	S5,S6,S11,S13,SF	E	yes	给会动的像素降权，动的场景里也能算位姿	有	有	Apache-2.0	预印本		
+amb3rslam2026	AMB3R-SLAM: Kilometer-scale SLAM with Hierarchical Backend	2026	S7,S9,S10,S12,S13	F	no	小网络跟踪，大网络在后面分层修正，一万帧以上仍实时	有	用 DA3 的（非商用）	Apache-2.0	预印本		
+scarfslam2026	ScaRF-SLAM: Scale-Consistent Reconstruction with Feed-Forward Models and Classical Visual SLAM	2026	S7,S10,S13	F	no	位姿全由老的 SLAM 给，三维网络只建图、只对齐尺度	有	用 DA3 的（非商用）	GPL-3.0	RA-L 2026 已录用（文内注明）		
+unisimslam2026	UniSim-SLAM: Feed-Forward SLAM with Unified Sim(3) Optimization	2026	S7,S10,S12,S13	F	no	两张图的跟踪和多张图的分段地图放进同一次求解	仓库只有占位页	没有	没写	预印本		
+vggtmotion2026	VGGT-Motion: Motion-Aware Calibration-Free Monocular SLAM for Long-Range Consistency	2026	S9,S10,S12,S13	F	no	用光流决定在哪里分段，转弯不被切断	没有	没有	没写	预印本		
+map2slam2026	Map2SLAM: From Streaming Map Prediction to Real-Time SLAM	2026	S7,S8,S9,SN,S12,S13,SF	H	yes	不改 LingBot-Map，外加回环和位姿图，还能撤回坏的一帧	有	用 LingBot-Map 的	Apache-2.0	预印本		
+aimslam2026	AIM-SLAM: Dense Monocular SLAM via Adaptive and Informative Multi-View Keyframe Prioritization with Foundation Model	2026	S9,S10,S11,S12	F	no	每次挑信息最多的几张旧图交给网络，不再固定取相邻的	有	用 VGGT 的	CC-BY-NC	ICRA 2026（据别文引用）		
+onthefly3r2026	On-the-Fly3R: Towards Robust Online 3D Reconstruction with Feed-Forward 3R Models for Large-Scale UAV Scenarios	2026	S8,S9,S10,S12,S13	F	no	大范围无人机照片在线重建，拼不上就换几张图重试	有	有	Apache-2.0	预印本		
+rovo2026	ROVO: Robust Rotation-Only Visual Odometry for UAVs at Low and Moderate Altitudes	2026	S5,S6,S11	-	no	俯视飞行只算朝向，不算位置	只有数据和评分脚本	不需要	没写	预印本		
+nadirslam2026	Evaluation of Monocular SLAM Systems on High-Altitude Nadir UAV Footage	2026	S7,S8,S11,S13 (e)	-	no	只测试：五种单目 SLAM 在 110 米以上俯视飞行的误差	没有	不需要	没写	预印本		
+uavslameval2026	Robust Visual SLAM for UAV Navigation in GPS-Denied and Degraded Environments: A Multi-Paradigm Evaluation and Deployment Study	2026	S7,S8 (e)	-	no	只测试：五种方法在暗、灰、模糊的室内画面里	没有	不需要	没写	预印本		
+failuredrift2026	Failure or Drift? Evaluating Monocular SLAM under Synthetic and Real-World Corruptions	2026	S8 (e)	-	no	只测试：把“跟丢”和“漂了”分开数	有	不需要	没写	预印本		
+confidentlylost2026	Confidently Lost: Silent Failure and Edge Deployment of Dense Visual SLAM under Photon Starvation	2026	S6,S8	F	yes	黑暗里网络自洽反常地高，这本身可当警报	答应放	不能放（许可）	没写	预印本		
+kvtracker2025	KV-Tracker: Real-Time Pose Tracking with Transformers	2025	S7,S9,SN	H	yes	把关键帧在网络里的中间结果存成地图，新帧只读它	有	用 π³ 的	非商用	预印本		
+orthoslam2026	OrthoSLAM: Aerial Localization and Mapping without a Surface Model	2026	SM,S1,S2,S3,S5,S6,S8,S9,S10,S11,SP	G	yes	只有正射图、没有高程，边飞边解位姿和地面高度	有	有	BSD	预印本		
+splattether2026	SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty	2026	SM,S2,S3,S4,S5,S6,S8,S11,SP,S12	G	yes	在高斯旧地图里跟踪，每个对应带学出的误差，和惯导一起解	没有	没有	没写	预印本		
+unblurslam2026	Unblur-SLAM: Dense Neural SLAM for Blurry Inputs	2026	S1,S5,S8,S10,S11	-	no	先判断糊不糊，再去模糊；太糊的帧跳过	有	有	Apache-2.0	预印本		
+kilogs2026	Robust and Efficient Monocular 3D Gaussian SLAM for Kilometer-Scale Outdoor Scenes	2026	S5,S7,S8,S10,S12,S13	F	no	三种算位姿的办法轮着用，点不够才叫更强的匹配网络	没有	没有	没写	预印本		
+bat2026	BA-T: An Iterative Transformer for Two-View Bundle Adjustment	2026	S11	-	no	用一个反复调用的网络层模仿联合优化，不列方程	有	有	代码 Apache-2.0；权重非商用	预印本		
+glideslam2026	GLidE-SLAM: GL-Accelerated Indirect-Direct Embedded SLAM	2026	S7,S8	A	yes	关键帧之间在显卡上直接对亮度，小电脑几毫秒一帧	有	不需要	GPL-3.0	预印本		
+scalix2026	Scalix: Uncertainty-Aware Scale-Consistent Monocular SLAM	2026	S10,S11,S12,S13	C	no	单目深度网络给米制尺度，每帧尺度带误差，一起优化	答应放	没有	没写	预印本		
+suremap2026	SURE-Map: Self-Correcting Streaming Geometric Foundation Models	2026	S6,SN,S11,S12,S13	H	yes	给 LingBot-Map 学一个“两帧对不对得上”的误差，据此修位置	有	有	Apache-2.0	预印本		
+caspar2026	Caspar: CUDA Accelerator for Symbolic Programming with Adaptive Reordering	2026	S13	D	no	写出误差公式，自动生成显卡求解器	有（SymForce 里）	不需要	Apache-2.0	预印本		
+instantsfm2025	InstantSfM: Towards GPU-Native SfM for the Deep Learning Era	2025	S13	D	no	整套全局重建都在显卡上解，可加深度先验	有	不需要	CC-BY-NC	预印本		
+uavba2025	Real-Time Bundle Adjustment for Ultra-High-Resolution UAV Imagery Using Adaptive Patch-Based Feature Tracking	2025	S1,S5,S9,S11	C	no	五千万像素航拍图不缩小，只跟几十个小块	没有	不需要	没写	预印本		
+tapnextpp2026	TAPNext++: What's Next for Tracking Any Point (TAP)?	2026	S5,S6,SN	E	yes	在线跟点，用千帧长视频训练，离开画面再回来也接得上	有	有	Apache-2.0	预印本		
+cowtracker22026	CoWTracker2: Motion-Aware Sparse Point Tracking by Warping	2026	S5,S6	E	no	跟少数点时借用周围的点，不再算整张图	有	有	非商用	预印本		
+trackon22025	Track-On2: Enhancing Online Point Tracking with Memory	2025	S5,S6,SN	E	no	逐帧跟点，每个点带一份可加长的外观记忆	有	有	MIT	T-PAMI 版式的 arXiv 稿		
+alltracker2025	AllTracker: Efficient Dense Point Tracking at High Resolution	2025	S5,S6	E	no	一次跟所有像素，当成多帧光流来算	有	有	MIT	ICCV 2025（据别文引用）		
+w12096	Low-Rate Cross-View Map Updates for Drift-Bounded Fixed-Wing VIO in GNSS-Denied Missions	2026	S11,S12,S2,S3,S7,S9,SM	-	no	低频地图校正辅助固定翼视觉惯性里程计	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w12070	Experimentation of an Integrated Vision-Aided Inertial Navigation System with Orthophoto Matching on a Fixed-Wing UAV	2026	S1,S11,S4,S5,S7,SM	-	no	用正射模板相关连续校正视觉惯性位姿	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w12045	CLARA: Cross-View Landmark Acquisition, Retrieval, and Anchoring as an Edge-Deployed Visual Trigger for Loosely Coupled UAV Navigation	2026	-	-	no	用语义地标识别修正漂移，未实现惯导滤波融合	旧轮称开放，未重查	segmentation weights in the repository	Apache-2.0	没查	第 4 版复核：已对原文裁决	adjudicated
+w04049	Real-Time UAV Navigation Using Machine Learning, Satellite Images, and Continuously Operating High-Speed Cameras with Enhanced Image Matching and Robust Feature Tracking	2026	S0,S1,S5	-	no	预存参考图配对估计目标像素位置，用于制导	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w12018	Adaptive UAV Visual Localisation Based on Improved Gradient-Damping Newton Method	2026	S3	-	no	用相机射线与地形求交计算目标地理坐标	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00351	SCAR: Satellite Imagery-Based Calibration for Aerial Recordings	2026	S0	-	no	用航拍与卫星图联合估计相机内外参	旧轮称开放，未重查	none needed	MIT	没查	第 4 版复核：已对原文裁决	adjudicated
+w03340	Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing	2026	S0,S1,S11,S2,S3,S5,S6,S7,S8,SM	-	no	已知三维赛门辅助无人机惯性状态估计	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w06074	Drift-Corrected Monocular VIO and Perception-Aware Planning for Autonomous Drone Racing	2025	S0,S1,S2,S4,S5,S6,S7,SM	-	no	赛门地图观测修正视觉惯性里程计漂移	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w03463	Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map	2026	S0,S1,S10,S12,SM	-	no	用图像节点图规划路径并由视图配准引导	旧轮访问失败，未重查	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00370	Sparse Anchors for Visual Multi-Session Registration in Changing Environments	2026	S1,S12,S13,S4,S7,S9,SM	-	no	用高斯特征地图对齐跨时段多相机轨迹	承诺开放；未核验	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w13158	Multi-cam Multi-map Visual Inertial Localization: System, Validation and Dataset	2026	S1,S10,S11,S12,S2,S3,S5,S7,S8,S9,SM	-	no	多相机视觉惯性定位联合估计多个地图的坐标变换	旧轮访问失败，未重查	none needed	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w06948	NeRF-VIO: Map-Based Visual-Inertial Odometry with Initialization Leveraging Neural Radiance Fields	2025	S0,S1,S11,S2,S3,S4,S5,S6,S7,S9,SM	-	no	用场景网络起步，由辐射场渲染约束视觉惯性估计	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00250	MoM: Metric World Mapping on Maps	2026	S0,S1,S10,S11,S12,S2,S3,S5,S9,SM	-	no	用二维街道图约束视频重建，并拒绝不合适的地图观测	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w13225	OMCL: Open-Vocabulary Monte Carlo Localization	2026	S0,S1,S12,S2,S3,S4,S7,SM	-	no	语义地图与里程计共同驱动粒子定位，可用文字筛起点	旧轮称开放，未重查	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w14635	Optical Coastal GNSS-Denied Navigation for Reduction in AUV Underwater Navigation Error	2026	-	-	no	用海岸轮廓粗选位置，测试候选预先包含真位置	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w13802	Visual SLAM with DEM Anchoring for Long-Range Lunar Surface Navigation	2026	S0,S1,S10,S11,S12,S13,S5,S7,SM	-	no	用已知地形的高度和法向约束双目位姿图	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w12883	GroundSLAM: A Robust Visual SLAM System for Warehouse Robots Using Ground Textures	2026	S1,S12,S13,S6,S7,S9,SM	-	no	整图核相关估计平面运动，并复用局部纹理地图	旧轮称开放，未重查	none needed	GPL-3.0	没查	第 4 版复核：已对原文裁决	adjudicated
+w03645	One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens	2026	S0,S1,S11,S2,S3,S5,S6,S9,SP	-	no	边运动边估计镜头及相机惯导标定，保持联合滑窗估计	承诺开放；未核验	coming soon	BSD	没查	第 4 版复核：已对原文裁决	adjudicated
+w06987	Observability Investigation for Rotational Calibration of (Global-pose aided) VIO under Straight Line Motion	2025	S11	-	no	证明直线平移时相机惯导转角仍有不可观方向	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w02369	Galilean Robots, Aristotelian Sensors: Joint Spatiotemporal Trajectory Estimation and Extrinsic Calibration	2026	S0	-	no	离线联合估计轨迹与传感器空间、时间标定	承诺开放；未核验	none needed	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w05340	Visual-Inertial Odometry for Ground Robots with Dynamic Camera-IMU Extrinsic Calibration	2026	S0,S11	-	no	借助已知机器人机械链在线修正相机惯导外参	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w04066	RECALL: Real-Time Recalibration of Multi-Camera Rigs via Learned OEM-Anchored Residuals	2026	S0,SC	-	no	看一次已知物体，就把多相机标定找回来	旧轮访问失败，未重查	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w02132	F2 SLAM: Turning Feed-Forward Geometry into Persistent Factors for SLAM	2026	S0,S1,S10,S11,S13,S4,S5,S6,S9,SN	-	no	把大模型的输出变成 SLAM 里带权重的约束	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w02818	InFlux++: Real and Synthetic Data for Estimating Dynamic Camera Intrinsics	2026	S0	-	no	只测试：焦距会变的视频数据集	旧轮只有数据工具	data on Hugging Face	BSD-3-Clause, data CC BY 4.0 (paper)	没查	第 4 版复核：已对原文裁决	adjudicated
+w00197	Keep It CALM: Toward Calibration-Free Kilometer-Level SLAM with Visual Geometry Foundation Models via an Assistant Eye	2026	S0,S1,S10,S12,S13,S2,S3,S4,S5,S6,S9	-	no	多加一只固定间距的相机来定尺度，边走边找内参	承诺开放；未核验	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00126	FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances	2026	S0,S1,S10,S11,S12,S13,S2,S3,S6,S7,S9,SU	-	no	冻结均值另估相对位姿协方差，供图优化和起步用	承诺开放；未核验	promised	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w03437	MUSE: Multimodal Uncertainty Quantification of State Estimation	2026	S0,S1,S7,SU	-	no	网络在旁边看里程计，给出它的误差大小	旧轮称开放，未重查	v1 checkpoint named in the README	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00146	GeoCond: A Conditioning-Aware Reliability Adapter for Feed-Forward 3D Reconstruction	2026	S0,S10,S13,S7,S9,SU	-	no	小网络判断大模型给的相对位姿能信几分	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00098	Eco3R: Pinned-Key Inference for Efficient and Streamable Feed-Forward 3D Reconstruction from Long Videos	2026	S0,S1,S10,S2,S7,S8,S9,SM,SN	-	no	用少量历史帧流式重建，并用对齐分数提示失败	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w02736	Human-in-the-Loop Neuro-Symbolic Drift Anticipation for Reliable Visual SLAM	2026	S0,S8	-	no	把人的提醒变成规则，提前预警漂移；只是概念	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w16404	A Framework for Integrity Monitoring for Positioning Through Graph-Based SLAM Optimization	2026	S1,S12,S13,S3,S4,S5,S6,S7	-	no	给带卫星定位的 SLAM 查完好性：几种运动猜测选一个	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w06020	Detection and Recovery of Adversarial Slow-Pose Drift in Offloaded Visual-Inertial Odometry	2025	S0,S7,S8	-	no	发现外部服务器送来的假位姿并丢掉	旧轮称开放，未重查	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w03505	Noctif3R: Feed-Forward Monocular Real-Time SLAM for Photon-Limited Scenes on Embedded Hardware	2026	S0,S1,S10,S12,S13,S5,S6,S7,S8,S9	-	no	测试近黑暗下的重建定位，含失败判别与重定位尝试	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w03349	MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments	2026	S0,S1,S5,S6,S7	-	no	森林里的逐帧里程计，尺度由网络学出	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w01019	AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video	2026	S0,S10,S13,S2,S3,S5,S6,S9	-	no	农田航拍分段重建，不可靠的连接降权	承诺开放；未核验	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w02357	G3AR: Graph-Guided Neural Visual Geometry for Scalable Multi-Sequence Aerial Registration	2026	S0,S1,S10,S13,S5,S6,S9	-	no	几千张航拍图分块重建，沿核对过的重叠树拼接	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w03160	Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery	2026	S0,S1,S10	-	no	超大航拍图切块做前馈重建	承诺开放；未核验	not given out, only the base network of others	non-commercial	没查	第 4 版复核：已对原文裁决	adjudicated
+w02123	Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback	2026	S0	-	no	快门时间错看起来和主点偏一样，没有地面点分不开	论文给地址，未核验	none needed	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w18340	Assessment of Radial Distortion Parameter Variability in Airborne Photogrammetry: Implications for Atmospheric Refraction	2026	S0	-	no	只测试：平差出的径向畸变随航高变化	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w13427	RGB and near-infrared aerial imagery dataset of a forested area with RTK-referenced UAV trajectories for visual SLAM and multispectral navigation development and benchmarking	2026	S0,S1	-	no	只测试：森林上空的彩色和近红外无人机数据	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w02273	ForVis: An In-Field Dataset and Benchmark for VIO Using Under-Canopy UAV Flights in Forests	2026	S0	-	no	只测试：七个惯导里程计飞十二段森林	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00448	When pose graphs are not enough: a failure analysis of pose-graph-based camera estimation for Gaussian splatting	2026	S1,S11,S13,S2,S3,S5,S6	-	no	失败报告：只用位姿图、不优化三维点，赶不上 COLMAP	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w14214	Camera-based Odometry in Proximity Flight Under Adverse Visual Factors	2026	S0	-	no	只测试：脏镜头、眩光、烟雾对惯导里程计的影响	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00083	DL-VINS-Factory: A Modular Framework for Learned Visual Front-Ends in Visual-Inertial SLAM	2026	S0,S1,S10,S11,S12,S13,S3,S5,S6,S9	-	no	可换前端的惯导 SLAM，比较各种特征在机上的表现	旧轮称开放，未重查	yes, with a data set on Hugging Face	GPL-3.0	没查	第 4 版复核：已对原文裁决	adjudicated
+w02756	HyVGGT-VO: Hybrid Dense Visual Odometry With Classical VO and Feed-Forward Model	2026	S1,S10,S11,S2,S3,S4,S5,S6,S7,S8,S9	-	no	平时跟点，存活不到八成才请大网络补上	旧轮称开放，未重查	uses VGGT	MIT	没查	第 4 版复核：已对原文裁决	adjudicated
+w02884	Jetson-ORB-SLAM3: Accuracy-Preserving GPU Implementation for Edge Computing Devices	2026	S0,S1,S11,S12,S13,S3,S5,S7	-	no	把 ORB-SLAM3 的特征前端和词袋检索搬到 GPU	旧轮称开放，未重查	没查	GPL-3.0	没查	第 4 版复核：已对原文裁决	adjudicated
+w02953	LBDU-VIO: Learned Bias Dynamics and Uncertainty for Visual-Inertial Odometry with Unreliable Vision	2026	S0,S3,S7	-	no	学惯导偏差和噪声，断图十秒仍能推算	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w13016	LC-MSCKF: Hybrid Learned and Innovation-Feedback Covariance Calibration for Visual-Inertial Odometry	2026	S0,S11,S3,S5,S6,S9	-	no	观测的权重由小网络和上次更新的意外程度决定	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w03331	MomentBA: Second-order Spatial Moments for Anisotropic Correspondence Uncertainty in Differentiable Bundle Adjustment	2026	S0,S1,S11,S5,S6	-	no	按相似度峰形状估点对不确定性，供惯导求解	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w03799	PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry	2026	S0,S1,S2,S3,S7,SN	-	no	循环网络里明写速度、重力和偏差，能撑短时黑屏	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w03926	ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors	2026	S10,S11,S13,S3,S5,S6,S9	-	no	用惯导里程计的点把大模型的小段地图拉正	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00300	RASR: Range-Aware Scale Recovery for Metric UAV Navigation	2026	-	-	no	给冻结的 MASt3R 加随距离变的尺度修正	旧轮称开放，未重查	yes	MIT	没查	第 4 版复核：已对原文裁决	adjudicated
+w00304	Real-Time Thermal-Inertial Odometry on Embedded Hardware for High-Speed GPS-Denied Flight	2026	S0,S1,S11,S2,S3,S5,S6,S7,S9,SC,SP	-	no	热像与惯导高速定位，先统一两路时间基准	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w05283	VI3: Grounding Pretrained 3D Foundation Models with Inertial Cues	2026	S0,S10,S11,S2,S3	-	no	用惯导给大模型的重建定尺度和重力方向	旧轮称开放，未重查	uses VGGT and VGGT-Omega	Apache-2.0	没查	第 4 版复核：已对原文裁决	adjudicated
+w06158	Efficient and Accurate Downfacing Visual Inertial Odometry	2025	S0,S1,S3,S5,S6,S7	-	no	朝下看的里程计，跑在毫瓦级芯片上	旧轮称开放，未重查	没查	MIT	没查	第 4 版复核：已对原文裁决	adjudicated
+w06490	HDVIO2.0: Wind and Disturbance Estimation with Hybrid Dynamics VIO	2025	S0,S1,S11,S3,S5,S9,SP	-	no	把推力和学到的机体模型当第三种观测，并估风	旧轮称开放，未重查	yes	GPL-3.0 (README)	没查	第 4 版复核：已对原文裁决	adjudicated
+w07002	OKVIS2-X: Open Keyframe-Based Visual-Inertial SLAM Configurable With Dense Depth or LiDAR, and GNSS	2025	S0,S1,S10,S11,S12,S13,S2,S3,S4,S5,S6,S9,SP	-	no	多传感器 SLAM 联合修正相机惯导外参并维护位姿图	旧轮称开放，未重查	yes	BSD	没查	第 4 版复核：已对原文裁决	adjudicated
+w00365	SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps	2026	S0,S1,S10	-	no	航拍图和卫星图一起重建，给卫星像素估高度	承诺开放；未核验	promised	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w14704	Reference-Based Exterior Orientation of Non-Metric Oblique Aerial Imagery with Reliability Screening and Multi-Frame Recovery	2026	S0,S1,S11,S12,S5,S7,S9,SM,SU	-	no	斜视图对正射图求位姿，再用学出的误差预测筛选	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w08649	Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation	2026	S0,S1,S10,S11,S4,S5,S6,S8,S9,SU	-	no	给重建网络加同场景判断，并输出位姿协方差	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w14243	Conservative Acceptance of Skyline Place Recognition for Global Corrections in GPS-Denied UAV Navigation	2026	S0,S1,S12,S2,S5,S6,S7,S8,S9	-	no	两个天际线都指同一处，且比别处高出一截才接受	旧轮称开放，未重查	uses a public model	MIT	没查	第 4 版复核：已对原文裁决	adjudicated
+w13296	PIVOT: Map-Identity Cross-Fitting for Thermal-to-Visible Localization	2026	S0,S1,S12,S5,S6,S7,S9,SM	-	no	热像配可见光地图，用没参与求解的点选答案	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w14876	TRACE-Loc: Causal Trajectory-Constrained Cross-View Localization for GNSS-Denied UAVs	2026	S0,S1,S12,S2,S3,S5,S6,S7,SM	-	no	用朝向、时间和速度把候选地点往前推	只有结果地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00258	MVDG: Efficient Multi-view 3D Disambiguation on Unconstrained Real-World Images	2026	S0,S1,S13,S9	-	no	多张图一起判断哪些只是长得像	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w08236	From Retrieval Benchmarks to Positioning-Service Claims for Smart Cities: An Estimator-Aware Audit of Visual Place Recognition	2026	S0,S1,S12,S7,SM	-	no	审计：检索分数高不等于位置可信，门槛不能搬家	旧轮称开放，未重查	没查	MIT, data CC-BY-NC	没查	第 4 版复核：已对原文裁决	adjudicated
+w08897	TRAIL: Trajectory-Aware Visual Place Recognition Against Unordered Databases	2026	S0,S1,S12,S7,SM	-	no	一串图对无序图库，相似度和运动合成链式模型	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00968	Adaptive Geodesic Conformal Prediction for Egocentric Camera Pose Estimation	2026	S0,SU	-	no	用校准残差给未来位姿预测补不确定范围	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00114	Exploiting Structure-from-Motion for Robust Vision-Based Map Matching for Aircraft Surface Movement	2026	S1,S10,S13,S5,S7,SM	-	no	用多帧重建拼图，再对卫星图估平面位姿	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00356	Seeing Across Skies and Streets: Feedforward 3D Reconstruction from Satellite, Drone, and Ground Images	2026	S0,S1,S10	-	no	卫星、无人机、地面图一起进网络，直接给位置	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w12148	UAV Inertial Navigation Correction System Based on Deep Learning for Matching Camera Images and Satellite Imagery	2026	S0,S1,S3,S7,SM	-	no	按惯导提供的位置裁卫星图，用空间特征估水平校正	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00409	Unifying UAV Cross-View Geo-Localization via 3D Geometric Perception	2026	S0,S1,S10,S12,SM	-	no	几张航拍图搭出小三维，转成俯视图再搜	旧轮仅README，未重查	not yet	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w14659	PiLoT v2: Pixel-to-Orthogonal Map Registration for Free-View UAV Geo-Localization	2026	S0,S1,S2,S3,S4,S6,S7,SM	-	no	对正射图加高程跟踪，重力和测距按权重进求解	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w15002	BevSplat: Resolving Height Ambiguity via Feature-Based Gaussian Primitives for Weakly-Supervised Cross-View Localization	2025	S0,S1,S10,S6,S7,SM	-	no	用高斯点把地面图转成俯视图，不假设地面平	旧轮称开放，未重查	on Drive	non-commercial by README	没查	第 4 版复核：已对原文裁决	adjudicated
+w00335	Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search	2026	S0,S1,S2,S3,S4,S5,S6,S7,S8,S9,SM	-	no	夜间热像对卫星图，试几个朝向取最有把握的	承诺开放；未核验	promised	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w17818	Infrared thermography and 3D-data fusion for architectural heritage	2026	S0,S1,S10,S13,S5,S6	-	no	热像与可见光联合标定、重建并给建筑贴温度纹理	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w08663	Relative Pose and Shift from a Single Affine Correspondence and Monodepth	2026	S0,S1,S10,S5,S6,S7	-	no	一个仿射点对加单图深度，就能解相对位姿	旧轮仅README，未重查	none needed	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w10570	MFilter: Pair-Conditioned Keypoint Matchability for Lightweight Sparse Matching	2026	S0,S1,S5,S6,S7	-	no	给每个候选点对打分：这一对图里能不能配	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w08824	SteinPnP: Non-Parametric Uncertainty Quantification in the Perspective-N-Point Problem	2026	S7	-	no	求位姿时给出整个分布，平面上能看到两个解	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w10337	Hierarchical Fourier–Mellin Phase-Correlation Matching for UAV Vision-Based Sensing: Independent Geometric Validation and Relative Orientation	2026	S0,S1,S5,S6,S7	-	no	不用网络，分块相位相关，没有支持的块丢掉	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w17719	From Qualitative to Quantitative: Geometric Degeneracy and Algebraic Conditioning in Minimal Pose Estimation	2026	S7	-	no	说明三点求位姿何时不稳，并给出快解法	旧轮称开放，未重查	none needed	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w15702	PnP*: A certifiable solver for Perspective-n-Point	2026	S7	-	no	用半定规划求相机位姿，并检验目标函数全局最优	旧轮称开放，未重查	none needed	MIT	没查	第 4 版复核：已对原文裁决	adjudicated
+w16696	Gyroscope-Guided Optimal Transport for SuperGlue: A Training-Free Epipolar-Arc Prior	2026	S0,S1,S3,S5,S6,S7	-	no	把陀螺转角放进匹配打分，不用训练	承诺开放；未核验	none needed	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w04254	Robust structure from motion for aerial-ground images via detector-free feature matching and multi-view track refinement	2026	S0,S1,S13,S5,S6	-	no	航拍配地面、能抗旋转的匹配，并修补点轨迹	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w02450	GeoBlur: Epipolar Geometry Estimation from a Single Motion-Blurred Image	2026	S0,S5,S6,S7	-	no	从一张糊图反推曝光时相机怎样动	论文给地址，未核验	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w05409	What VGGT Knows About Overlap: Probing Geometric Foundation Models for Co-Visibility	2026	S0,S1,S13,S5,S9	-	no	从冻结的 VGGT 读出两张图是否看到同一处	旧轮访问失败，未重查	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w00419	VGA: Empowering Aerial-Ground Localization by Visual Geometry Alignment	2026	S0,S1,S10,S5,S6,S7	-	no	航拍配地面，把图中读出的重力当附加约束	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w17442	AI-Based Camera Pose Estimation on Mixed Aerial and Ground Images: A Comparative Study	2026	S0,S13,S5,S6	-	no	只测试：一栋楼的空地联合重建	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+w10935	Rolling Shutter Relative Pose Estimation Made Practical	2026	S1,S5,S6,S7	-	no	卷帘快门的相对位姿，只要七个仿射点对	旧轮称开放，未重查	none needed	MIT	没查	第 4 版复核：已对原文裁决	adjudicated
+w15179	Certify or Abstain: Exact Homography Certificates via Constrained Matrix Zonotopes	2026	S7,SU	-	no	在有界点噪声前提下给单应误差界，超限可拒绝	论文未给代码地址	没查	没写	没查	第 4 版复核：已对原文裁决	adjudicated
+v4_ae6936a10c00	Safety-quantifiable Line Feature-based Monocular Visual Localization with 3D Prior Map	2025（期刊记录）	S0,SM,S1,S3,S4,S5,S6,S7,SU	-	no	以先验三维线约束视觉惯性位姿并另算保护级（开放预印本）	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w15721	Protection Levels for Vision-Based Pose Estimation	2026	S7,SU	-	no	在给定故障模型下，为跑道PnP位姿计算保护级	论文未给代码地址	没查	论文版权：IEEE；代码许可未说明	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+v4_b43b6ffe9ac1	RTAPM: A Robust Top-View Absolute Positioning Method with Visual–Inertial Assisted Joint Optimization	2025	SM,S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,S11	-	no	以首次GNSS定位起步，融合地图线点匹配与视觉运动	论文未给代码地址	没查	论文许可：CC BY；代码许可未说明	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w09546	Towards UAV Localization in GNSS-Denied Environments: The SatLoc Dataset and a Hierarchical Adaptive Fusion Framework	2025	S0,SM,S1,S3,S5,S6,S7,S8,S12	-	no	按置信度融合卫星图定位、帧间位移与光流速度	承诺开放；未核验	没查	论文许可：CC BY；代码许可未说明	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w11705	Long-Duration UAV Localization Across Day and Night by Fusing Dual-Vision Geo-Registration with Inertial Measurements	2025	S0,SM,S1,S2,S3,S4,S5,S6,S7,S8	-	no	已测夜间热图配准与定位；完整惯导融合只测可见光数据集2	论文未给代码地址	没查	论文许可：CC BY；代码许可未说明	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w12091	Layered Inertial-Terrain-Visual Navigation for UAVs Under GNSS-Denied Conditions: A Case Study over the Tibetan Plateau	2026	S0,SM,S1,S2,S3,S4,S5,S6,S7,S8,S12	-	no	在单一地形上仿真分层导航，视觉收益采用理想估计	论文未给代码地址	没查	论文许可：CC BY；代码许可未说明	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w18853	OPsCV: A Robust Framework for Aerial Navigation under Global Positioning System Denied Conditions	2026	S0,S3,S7	-	no	以真实飞行惯导数据和模拟视觉位置检验融合	论文未给代码地址	没查	论文页脚：CC BY；代码许可未说明（PDF视觉核对）	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w05430	When Your State Estimator Has Lost The Plot: Detecting Estimator Failures Via Spectral Analysis	2026	S0,S8	-	no	以近期速度的高频功率判断估计退化，未执行恢复	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w07633	Trifocal Tensor and Relative Pose Estimation with Known Vertical Direction	2025	S1,S5,S6	-	no	给定竖直方向，从三视图对应估计相对位姿	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w00390	TACO: Trajectory Aligning Cross-view Optimisation	2026	S0,SM,S1,S2,S3,S4,S5,S7,S8,S12,S13	-	no	以持续罗盘航向和稀疏卫星图匹配约束平面惯导轨迹	论文给地址，未核验	The FG2 network is used with its published weights; TACO-specific weight release is not stated.	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w05519	ZEROSYNC: LEARNING MOTION MATCHING FROM PAIRED RELATIVE TIMESTAMP SHIFTS	2026	S0	-	no	以成对时间扰动训练时差估计，绝对硬件时钟未验证	承诺开放；未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w03862	Portable Active Recovery under Timed and Position-Dependent Visual Outages	2026	S3,S5,S7,S8,S12	-	no	仿真中先判断视觉中断，再回退探测并用同航次地图修正	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w12766	Exposure-Midpoint Temporal Alignment and Risk-Aware Adaptive Feature Tracking for Stereo Visual–Inertial Odometry	2026	S0,S1,S2,S3,S4,S5,S6,S10,S11	-	no	用硬件曝光中点时间和成像风险调整双目惯导前端	论文未给代码地址	没查	Article: Creative Commons Attribution (CC BY); code license not stated.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+v4_e5d4b2da481e	iKalibr: Unified Targetless Spatiotemporal Calibration for Resilient Integrated Inertial Systems	2024（所读预印本）	S0	-	no	离线联合标定多类传感器外参、时差与重力，需充分运动激励	论文给地址，未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w00100	Efficient and Robust Absolute Pose Estimation via Gravity-Prior-Driven Transformation Decoupling and Pose Refinement	2026	S6,S7	-	no	给定重力与三维对应，先投票筛错再求相机位姿	承诺开放；未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w01729	Differential 6-DOF Pose Estimation with Provable First-Order Immunity to Camera Calibration Errors	2026	S7	-	no	已知三维控制点下估计相机平台微小相对运动	承诺开放；未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w07487	SUPER – Sensitivity-based Uncertainty-aware Performance and Risk Assessment in Visual Inertial Odometry	2026	S0,S1,S3,S5,S6,S10,S11	-	no	按双目轨迹离散度调节观测权重，未显示普遍精度收益	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w12975	Integrity-Aware Hierarchical Navigation for UAVs Under GNSS Spoofing and Multi-Sensor Degradation	2026	S0,SM,S1,S3,S7,S8,S11,S12	-	no	多源失效后用预存地图恢复定位，并平滑接回飞控	论文未给代码地址	没查	Article license: CC BY; code license not stated.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w12378	An Online Calibration Method for UAV Electro-Optical Pod Zoom Cameras Based on IMU-Vision Fusion	2026	S0,S1,S3,S4,S5,S6,S9,S11	-	no	用惯导与视觉联合更新变焦内参与场景，试验使用人工标记	论文未给代码地址	没查	Article license: CC BY; code license not stated.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w17017	Target Tracking-Based Online Calibration of UAV Electro-Optical Pod Installation Errors	2026	S1,S5,SC	-	no	用已知坐标目标在飞行中标定吊舱安装转角，仍依赖GPS	论文未给代码地址	没查	The article is open access under the Creative Commons Attribution (CC BY) license; no code license is stated.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w14014	Robust Visual-Inertial Odometry with Learning-Based Line Features in a Illumination-Changing Environment	2025	S0,S1,S2,S3,S5,S6,S9,S10,S11,SP	-	no	以学习线特征增强惯性里程计，光照压力试验主要是图像扰动	论文未给代码地址	没查	The article is under Creative Commons Attribution; no code license is stated.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w03993	RACE: Real-Time Adaptive Camera Calibration via Control Theory	2026	S1,S10,S11,SC	-	no	独立更新相机内参并回送SLAM，所测轨迹收益有正有负	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w12066	Dynamic Confidence Weighted Visual-Inertial Sensor Fusion for Global Positioning System-Denied Navigation	2026	S0,S1,S2,S3,SN,S7,SU	-	no	预测视觉与惯导位姿误差来调融合权重，部分序列仍退化	论文未给代码地址	Published pretrained DeepVO weights are reused; release of this paper's MLP weights is not stated.	Article: Creative Commons Attribution 4.0 International; code license not stated.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w12785	Fault-tolerant cross-modal pose realignment for heterogeneous air–ground localization	2026（元数据）	SM,S1,S2,S3,S5,S6,S8,S10,S11	-	no	借激光地图和有界粒子群恢复位姿，室外仅对照机载激光里程计	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w12951	IMU-Guided Line Tracking and Support-Adaptive Normalized Line Factors for Point–Line Visual–Inertial Odometry	2026在线；2027卷期	S0,S1,S2,S3,S5,S6,S9,S10,S11	-	no	用惯导和点流关联线段，历史残差调权仍不是校准误差界	须向作者申请	没查	Article: Creative Commons Attribution (CC BY); implementation code license is not stated.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w07886	AGENTIC RELATIVE CAMERA POSE ESTIMATION VIA LEARNED RANKING AND VERIFICATION	2026	S0,S1,S5,S6,S7,SU	-	no	按图像对选择解算器并验证相对位姿，预算用尽仍返回估计	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w00364	SkyAnchor: Updating Metric-scale Aerial 3D Gaussian Scenes from Unposed Ground-View Sequences	2026	S0,SM,S1,S2,S5,S6,S7,S9,S10,S11,S12	-	no	借航空三维参考离线恢复地面轨迹并更新高斯，不是实时导航	论文未给代码地址	没查	Article: Creative Commons Attribution 4.0 International License; code license not stated.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w00245	Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments	2026	SM,S1,S2,S3,S9,S10,S12,S13	-	no	以多段RGB-D匹配航图并解全局轨迹，旧图试验仅覆盖部分序列	论文给地址，未核验	没查	Code license not stated. IEEE article notice permits personal use and requires IEEE permission for other uses.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w12065	Dynamic-Aware Point-Line Visual SLAM with Loop-Consistent Semantic Mapping	2026	S0,S1,S3,S5,S6,S7,S9,S10,S11,S12,S13	-	no	用动态权重和点线改善视觉SLAM，闭环后按锚帧重排体素	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w14894	UAV Imagery for Ground Vehicle Visual Localization: Reference Database Construction versus Query-Stage Matching	2026	S0,SM,S1,S5,S7,S10,S11,S12	-	no	分开比较航拍建图与查询的作用，用邻帧补齐失败位姿	论文未给代码地址	没查	Article: Creative Commons Attribution Non-Commercial License; code license not stated.	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w00485	BEV-Patch-PF: Particle Filtering with BEV-Aerial Feature Matching for Off-Road Geo-Localization	2026	S0,SM,S1,S2,S3,S4,S6,S7	-	no	用深度生成俯视特征并粒子滤波定位，须给初始位置	给项目页；代码未说明	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+v4_f3bed84ba9eb	Unsupervised Multiview UAV Image Geolocalization via Iterative Rendering	2025	S10	-	no	每组查询先重建高斯场景，再迭代渲染和检索	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w02785	Improved Fusion of Optical Flow and Dead Reckoning for UAV Navigation Using Digital Terrain Models and Data-Driven Velocity Correction	2026	S0,SM,S1,S3,S5,S7	-	no	用地表高度修正光流速度，试验仍用GPS查图并重置	论文说未公开	没查	article CC BY; code licence not stated	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w03531	Not Losing Your Way: Mitigating Visual-Inertial Odometry Drift through On-Demand Visual Feature Creation	2026	S3,S5,S6,S8,S9,S10,S11	-	no	监测里程计退化后投放地标，真实飞行由外部定位控制	论文说法有矛盾，未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w05515	ZeD-MAP: Bundle Adjustment Guided Zero-Shot Depth Maps for Real-Time Aerial Imaging	2026	S0,S1,S4,S5,S6,S9,S10,S11	-	no	用局部束调整引导深度扩散建图，未验证相机位姿误差	论文未给代码地址	没查	article CC BY 4.0; own code licence not stated	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w04772	Resilient Odometry via Hierarchical Adaptation	2026	S0,S1,S3,SN,S5,S6,S7,S8	-	no	按传感器退化切换里程计，在线适应不等于误差保证	给项目页；代码未说明	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w06545	ICD-Net: Inertial Covariance Displacement Network for Drone Visual-Inertial SLAM	2025	S0,S2,S3,S11,SP	-	no	用惯导位移约束联合优化，试验对齐仍借助真值旋转	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w03647	One year in a forest: Analyzing the challenges of autonomous navigation in subarctic environments	2026	-	-	no	跨季节地面实测九种方法，回环与旧图定位仍可能失效	仅组件与结果资源	没查	article CC BY 4.0; experiment-code licence not stated	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w05240	VeloBins: Learning Velocity and Its Uncertainty via Bins and Error-Conditioned Gaussian Labels for Aerial Inertial Odometry	2026	S0,S3,S7	-	no	速度分箱同时给出惯导约束与方差，还需电机信号	承诺开放；未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w05671	Aerial-Ground Image Feature Matching via 3D Gaussian Splatting-based Intermediate View Rendering	2025	S0,SM,S1,S5,S6,S10	-	no	从航拍高斯场景预生成中间视图，再传递跨视角点对	只有组件地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w08764	SeqLoc: Beyond the Single Frame for Cross-View Geo-Localization in Feature-Sparse Scenes	2026	S0,S1,S7	-	no	递推融合弱纹理地图定位，主试验用真值里程计	论文称公开，未核验	没查	Mapillary input imagery CC BY-SA 4.0; own code licence not stated	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w17513	BIM-Constrained Elastic Fusion Navigation Framework for UAV Bridge Inspection Under Intermittent GNSS Outage	2026	S0,SM,S1,S3,S5,S6,S9,S11,S12,S13	-	no	以桥梁三维模型约束视觉惯导，实地轨迹误差参照存疑	论文未给代码地址	没查	article CC BY; own code licence not stated	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w12159	Visual-Inertial Navigation and SLAM Techniques for Fixed-Wing UAVs in GNSS-Denied Environments	2026	S3,S5,S11	-	no	固定翼视觉惯导扩展摘要，未给数值飞行评测	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w07348	SF-Loc: A Visual Mapping and Geo-Localization System Based on Sparse Visual Structure Frames	2025	S0,SM,S1,S5,S6,S7,S9,S10,S11,S12	-	no	用紧凑图像深度地图联合多帧定位，水平RMSE只统计通过筛选的案例	论文给地址，未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+v4_ccf0b064f8ff	OSMLoc: Single Image-Based Visual Localization in OpenStreetMap with Fused Geometric and Semantic Guidance	2025	S0,SM,S1,S2,S3,S7	-	no	平面地图匹配并递推位姿，序列试验用加噪真值运动	论文给地址，未核验	paper states pretrained models available; no checkpoint verified	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w18016	SENSITIVITY ANALYSIS AND OPERATIONAL LIMITS OF PNP/P3P UAV LOCALIZATION IN GNSS-DENIED ENVIRONMENTS	not stated	S7	-	no	用已知信标对应模拟PnP误差，尚未实飞验证	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w00050	Change-Robust Online Topological Memory for Long-Term Relocalization and Semantic Navigation	2026	S0,SM,S1,S3,S5,S6,S7,S9,S12,S13	-	no	以跨帧位姿假设核验旧地点，实测跨序列仍常失败	论文给地址，未核验	没查	component licences listed; own code licence not stated	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w01783	Does Robust VIO Need More Learning? Geometry-Verified Visual Measurements under Distribution Shift	2026	S0,S1,S3,S5,S6,S9,S10,S11,SP	-	no	以几何筛查和代理方差加权双目惯导，再传播三维点误差	承诺开放；未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w09925	Consensus Capture in Reference-Based UAV Video Stabilization: A Benchmark on Dynamic Urban Scenes	2026	S1	-	no	稳像基准揭示一致误匹配，测量车辆掩膜的作用	论文给地址，未核验	geo-trax detector weights stated CC BY4.0; new matcher weights not stated	benchmark code MIT; detector weights/data licences distinct	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w00297	QuacamFM: Quaternion-Constrained Flow Matching for Camera Pose Estimation	2026	S0,S1	-	no	以四元数生成流直接估计多视图相对位姿，未验证地图定位	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w00453	XDG: Accelerated Visual Disambiguation	2026	S0,S1,S13	-	no	用双向图像对分类压低重复结构误配，部分稀疏重建反变差	论文给地址，未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w02724	How to Reduce Localization Ambiguity? Geometry-Semantic Constrained BEV Representation Learning for Satellite-Ground Localization	2026	S0,S1,S5,S6,S7,S10	-	no	以深度伪标签和语义约束俯视对应，定位改善依赖场景	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w07996	CM-Bench: A Comprehensive Cross-Modal Feature Matching Benchmark Bridging Visible and Infrared Images	2026	S0,S1	-	no	评测热红外配对并学习预处理，低中位误差仍可伴随大量失败	承诺资源开放；代码未说明	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w09245	GLEAM: Learning to Match and Explain in Cross-View Geo-Localization	2026	S0,S1,S12	-	no	统一跨视角检索并给出核验解释，未证明困难假地点的误接纳界	承诺开放；未核验	future release promised; no separate URL	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w05828	C3Po: Cross-View Cross-Modality Correspondence by Pointmap Prediction	2025	S0,S1,S5,S6,S7,S10	-	no	无高程平面图上的二维相机定位；只有位置误差按图对角线归一化，角度另测	给项目页；代码未说明	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w07363	Simultaneous Localization and 3D-Semi Dense Mapping for Micro Drones Using Monocular Camera and Inertial Sensors	2025	S0,S1,S3,S5,S6,S7,S10,S11	-	no	融合单目与飞行器接口速度角度，局部建图误差口径仍有疑点	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w13961	MINS: Efficient and Robust Multisensor-aided Inertial Navigation System	2023	S0,S1,S2,S3,S5,S6,S9,S10,S11	-	no	联合估计多传感器状态与标定，车轮起步不能直接用于无人机	论文给地址，未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w00020	AnyMatch: Supercharging Universal Multi-Modal Image Matching with Large-Scale Single-View Images	2026	S0,S5,S7	-	no	从单图合成跨模态匹配监督，补全幻觉与伪深度仍会影响实测	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w01026	AI-IO: An Aerodynamics-Inspired Real-Time Inertial Odometry for Quadrotors	2026	S0,S3,S7	-	no	用惯导与旋翼转速估速度，经滤波输出位姿，风与机型仍有限制	论文给地址，未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w02226	FLIGHT: Fibonacci Lattice-based Inference for Geometric Heading in real-Time	2026	S0,S1,S3,S5,S6,S7	-	no	已知旋转后求平移方向并改进跟踪，不提供位移尺度	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w04888	The Geometric Observability Index: Influence, Fisher Information, and Weak Observability in SE(3) Pose Estimation	2026	S0,S6,S7,S8	-	no	区分测量影响与异常检验，退化诊断不是位姿误差上界	论文给地址，未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w07458	Statistical Uncertainty Learning for Robust Visual-Inertial State Estimation	2025	S3,S5,S6,S7,S9,S10,S11	-	no	用优化后的地标散布调整观测权重，未证明跨帧误差独立	承诺开放；未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w04030	RBE-Flow: Recurrent Bayesian Estimation on Feature Manifolds for Cross-Modal Registration	2026	S0,S1,S5,S6	-	no	同一图对内交替细化光流与协方差，未建立跨帧误差模型	论文给地址，未核验	The method uses publicly released XoFTR pretrained weights; a RBE-Flow weights release is not stated.	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w02096	Ex-Sim(3)-Reg: 2D-3D Correspondence Pruning via Extended Sim(3) Registration	2026	S0,S5,S6,S7,S10	-	no	按深度噪声修正三维对应再求位姿，仍依赖尺度范围与内点假设	论文给地址，未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w03869	PosePlaner: Denoising Any Feed-Forward Pose Predictor from Pairwise Planar Geometry	2026	S0,S3,S5,S6,S7,S9,S10,S11,S13	-	no	用平面对应细化旋转与平移方向，不恢复新的尺度	给项目页；代码未说明	No PosePlaner weight release is stated; the released ScanNet checkpoint mentioned is for the NopeSAC evaluation head.	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w10210	FoMNet: Adaptive Kernels Meet Contextual Matching for Cross-Modal Homography Estimation	2026	S0,S1	-	no	细化跨模态相关分数并估单应，不直接输出相机地图位姿	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w11142	TeaMatch: Teachable Cross-Modal Representation Learning for 2D–3D Matching	2026	S0,S1,S5,S6,S7	-	no	用弱探针改善图像点云匹配训练，推理仍需三维参考与内参	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w08716	ROSETTA: Rotation Subspace Estimation for Training-free Transmodal Alignment	2026	S0,SM,S1,S12,S13	-	no	在描述空间对齐跨模态检索，定位表依赖近似先验与模拟里程计	承诺开放；未核验	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind
+w08789	Smooth Inliers, Erratic Outliers: Frequency-Aware Mamba for Two-View Correspondence Learning	2026	S0,S1,S5,S6,S7	-	no	在单个图对内筛选点对，重复纹理的一致错配仍可能通过	论文未给代码地址	没查	没写	没查	第 4 版新读：两遍盲读，再对原文裁决	adjudicated_two_blind

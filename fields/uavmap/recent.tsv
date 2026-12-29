@@ -1,0 +1,156 @@
+id	title	year	positions	scope	source
+aerialvl	AerialVL: A Dataset, Baseline and Algorithm Framework for Aerial-based Visual Localization with Reference Map	2024	U1,U2,UD,U0,U3,U6,U4,U8,UR,U5,U9,U10	whole system and dataset/component	https://doi.org/10.1109/lra.2024.3441491
+aeromap3d	AeroMap3D: Anchoring Monocular UAV 6-DoF Localization to Visual-Geometric-Semantic Map Priors	2026	U1,U2,UD,U0,U4,U5,U6,U9,U7,U8,UR,U10	whole system	https://arxiv.org/html/2607.14009v1
+airzoo	AirZoo: A Unified Large-Scale Dataset for Grounding Aerial Geometric 3D Vision	2026	UD,U2,U0,U4,U5,U6,U8	data/evaluation	
+anyvisloc	Exploring the best way for UAV visual localization under Low-altitude Multi-view Observation Condition: a Benchmark	2026	U1,UD,U0,U3,U6,U4,U8	data/evaluation	https://arxiv.org/abs/2503.10692
+citeW7134817142	Scale-Aware UAV-to-Satellite Cross-View Geo-Localization: A Semantic Geometric Approach	2026	U0,U1,UD,U3,UG,U4,U5,U6,U8	single-image localizer with semantic metric-scale estimation	https://doi.org/10.48550/arxiv.2603.07535
+continuloc2026	ContinuLoc: Continuous Pose Inference over Neural Fields for UAV Geo-Localization	2026	UD,U0,U2,U3,U4,U5,U6,U8	whole system	https://arxiv.org/pdf/2611.29276
+crossloc	CrossLoc: Scalable Aerial Localization Assisted by Multimodal Synthetic Data	2022	U1,UD,U0,U7,U8	whole system	https://arxiv.org/html/2112.09081
+curriculumloc	CurriculumLoc: Enhancing Cross-Domain Geolocalization through Multi-Stage Refinement	2024	UD,U0,U3,U6,U4,U5,U7,U8	single-image localizer	https://arxiv.org/abs/2311.11604
+cvd	Robust Drone-View Geo-Localization via Content-Viewpoint Disentanglement	2025	UD,U0,U3,U2,U6,U4	retrieval-only	https://arxiv.org/abs/2505.11822
+deco	DECO: Depth-Guided Co-Visibility Reasoning for Low-Altitude UAV Visual Localization	2026	UG,U3,U5,U6,U7,U8	single-image localizer	https://arxiv.org/abs/2608.22289
+dsmac1994	IMAGE PROCESSING FOR TOMAHAWK SCENE MATCHING	1994		outside: historical context only; non-operational overview	https://www.jhuapl.edu/Content/techdigest/pdf/V15-N03/15-03-Irani.pdf
+dsmquality2026	Observation Quality in DSM-Assisted Aerial Localization: A Benchmark and Base-Anchored Uncertainty Calibration	2026	U3,U5,U6,U7,U8,U9,UD,U0	single-image localizer and fixed-mean uncertainty-calibration benchmark	https://arxiv.org/pdf/2610.18564
+footprint_loc	Large-Scale Geometric Map-Based Localization of UAVs in GNSS-Denied Urban Environments	2026	U0,U2,U3,U9,U6,UG,U10,U4,U8,U7	whole system	https://arxiv.org/html/2609.28225v1
+foundloc	FoundLoc: Vision-based Onboard Aerial Localization in the Wild	2023	U2,U0,U3,U6,UR,U4,U8,U10	whole system	https://arxiv.org/html/2310.16299
+game4loc	Game4Loc: A UAV Geo-Localization Benchmark from Game Data	2025	UD,U2,U0,U3,U6,U4,U8	single-image localizer	https://arxiv.org/html/2409.16925v2
+gis_superglue	A Gis Aided Approach for Geolocalizing an Unmanned Aerial System Using Deep Learning	2022	U1,U2,U0,U3,U6,U8	whole UAS map-localization system; each frame is localized independently	https://arxiv.org/abs/2208.12251
+hier_matching	Hierarchical Image Matching for UAV Absolute Visual Localization via Semantic and Structural Constraints	2025	U2,UD,U0,U3,U6,U4,U5,U8	whole system	https://arxiv.org/abs/2506.09748
+kidnapped_uav	The Kidnapped UAV Problem: Self-Supervised Detection and Recovery of Localization Failures for GNSS-Denied Navigation	2026	U0,U2,U4,U3,U6,U8,U10,U9	whole system	https://doi.org/10.33012/2026.20744
+kinnari	GNSS-denied geolocalization of UAVs by visual matching of onboard camera images with orthophotos	2021	U1,U3,U0,U4,U6,UR,UG,U8,U10	whole system	https://doi.org/10.1109/icar53236.2021.9659333
+knowwhen	Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight	2026	U2,U3,U5,U6,U4,U7,U0,UD,U9,U8,UR,U10	whole system	
+lights_out	Lights Out: A Nighttime UAV Localization Framework Using Thermal Imagery and Semantic 3D Maps	2026	U0,UD,U1,U2,U3,U5,U6,U8	map registration component	https://arxiv.org/abs/2604.26201
+locsuff	Localization Is Sufficient for GPS-Denied Aerial Navigation	2026	U2,U3,U6,U4,U8,U10,U9	whole system	
+lodloc2	LoD-Loc v2: Aerial Visual Localization over Low Level-of-Detail City Models using Explicit Silhouette Alignment	2025	U1,UD,U0,U3,U4,U5,U6,U8	single-image localizer	https://doi.org/10.1109/iccv51701.2025.02470
+lodloc_v1	LoD-Loc: Aerial Visual Localization using LoD 3D Map with Neural Wireframe Alignment	2024	U0,U1,U2,U5,U3,U4,U6,U8	whole system	https://arxiv.org/html/2410.12269v1
+lodlocv32026	LoD-Loc v3: Generalized Aerial Localization in Dense Cities using Instance Silhouette Alignment	2026	UD,U1,U2,U0,U3,U4,U5,U6,U8	whole system	https://arxiv.org/pdf/2603.19609
+lodlocv42026	LoD-Loc v4: Towards Generalized Aerial Visual Localization via Panoptic LoD 3D Map Registration	2026	U1,UD,U0,U3,U4,U5,U6,U8	whole system	https://arxiv.org/pdf/2611.00704
+lsgs_loc	LSGS-Loc: Towards Robust 3DGS-Based Visual Localization for Large-Scale UAV Scenarios	2026	U1,U2,U3,U4,U5,UR,U6,U8,U7	single-image localizer	https://arxiv.org/abs/2604.05402
+lsvl	LSVL: Large-scale season-invariant visual localization for UAVs	2023	U0,U2,U4,UR,U3,U6,UG,U8,U10,U9	whole system	https://arxiv.org/html/2212.03581
+majdik	Air-ground Matching: Appearance-based GPS-denied Urban Localization of Micro Aerial Vehicles	2015	U2,U8,U10,U0,U3,U6,U4,U7,U9,UR	whole system	
+nassar	A Deep CNN-Based Framework For Enhanced Aerial Imagery Registration with Applications to UAV Geolocalization	2018	U1,U3,U5,U6,U8,U10,UR,U0	whole system	https://doi.org/10.1109/cvprw.2018.00201
+naviloc	NaviLoc: Trajectory-Level Visual Localization for GNSS-Denied UAV Navigation	2026	U2,U3,UR,U6,U7,U4,U5,U8,U9	whole system	https://www.mdpi.com/2504-446X/10/2/97
+oaW2067170667	Vision-based Absolute Localization for Unmanned Aerial Vehicles	2014	U2,U4,U5,U3,U6,U10,U8	whole system	https://doi.org/10.1109/iros.2014.6943040
+oaW2078304098	Vision-Based Unmanned Aerial Vehicle Navigation Using Geo-Referenced Information	2009	U1,U0,U3,U4,UR,U6,U5,U8,U10	whole system	https://doi.org/10.1155/2009/387308
+oaW4206760693	A Transformer-Based Feature Segmentation and Region Alignment Method For UAV-View Geo-Localization	2021	UD,U0,U3,U5,U6,U4	retrieval-only	https://doi.org/10.1109/tcsvt.2021.3135013
+oaW4281551136	VPAIR - Aerial Visual Place Recognition and Localization in Large-scale Outdoor Environments	2022	U0,U2,U3,U5,U6,U4,U7,U8	data/evaluation with an implemented single-image ego-pose baseline	http://arxiv.org/abs/2205.11567
+oaW4288055983	ALTO: A Large-Scale Dataset for UAV Visual Place Recognition and Localization	2022		data/evaluation	http://arxiv.org/abs/2207.12317
+oaW4322576645	SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite	2023	UD,U0,U2,U5,U3,U6,U4	data/evaluation	https://doi.org/10.1109/tcsvt.2023.3249204
+oaW4392616988	SDPL: Shifting-Dense Partition Learning for UAV-view Geo-localization	2024	UD,U0,U3,U5,U6,U4	retrieval-only	https://doi.org/10.1109/tcsvt.2024.3424196
+obliqueloc2026	ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map	2026	U3,U10,U4,U5,UG,UR,U6,U7,U8,U9	whole system: continuous ego-map localization from a monocular UAV sequence	https://arxiv.org/pdf/2612.04930
+ortholoc	OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata	2025	U1,U6,U7,U8,U0,U5,U9	data/evaluation	https://arxiv.org/html/2509.18350
+orthoslam2026	OrthoSLAM: Aerial Localization and Mapping without a Surface Model	2026	U7,UG,U0,U6,U5,U8,U4,U9,U10,UR	whole system	https://arxiv.org/pdf/2612.04261
+orthotrack	OrthoTrack: Continuous 6-DoF UAV Trajectory Estimation Anchored in Public Orthophotos	2026	U1,U4,U7,U5,U8,U10,U9,UR	whole system	https://arxiv.org/html/2606.25245v1
+p226	PRECISE 3D GEO-LOCATION OF UAV IMAGES USING GEO-REFERENCED DATA	2015	U2,U4,U5,U3,U6,U7,U9,U8	single-image localizer	https://doi.org/10.5194/isprsarchives-xl-1-w5-269-2015
+p231	BRM Localization: UAV Localization in GNSS-Denied Environments Based on Matching of Numerical Map and UAV Images	2020	UD,U0,U2,UR,U3,U4,U10,U9,U8	whole system	https://doi.org/10.1109/iros45743.2020.9341682
+p235	Aerial Map-Based Navigation Using Semantic Segmentation and Pattern Matching	2022	U2,U3,U8,UR,U4	single-image horizontal localizer on simulated object patterns; wider architecture proposed only	http://arxiv.org/abs/2107.00689
+p254	Range–Visual–Inertial Odometry with Coarse-to-Fine Image Registration Fusion for UAV Localization	2023	U1,U2,U0,U10,U3,UG,UR,U4,U6,U5,U9,U7,U8	whole system	https://doi.org/10.3390/drones7080540
+p300	Geometry-aided Vision-based Localization of Future Mars Helicopters in Challenging Illumination Conditions	2026	U1,UD,U0,U4,U5,U6,U7,U8,U3	whole system	https://doi.org/10.1109/icra57385.2026.11696980
+p301	Georeferenced UAV Localization in Mountainous Terrain Under GNSS-Denied Conditions	2025	U1,UR,U4,U3,U5,U8,U10,U0	whole system	https://doi.org/10.3390/drones9100709
+p302	Global Map Optimization Based Real-Time UAV Geolocation Without GNSS	2025	U1,U2,U3,U4,U5,U6,U7,U8,U9,U10	whole system	https://doi.org/10.20944/preprints202501.0678.v1
+p338	Visual Geolocalization for Aerial Vehicles via Fusion of Satellite Remote Sensing Imagery and Its Relative Depth Information	2025	U1,U6,U5,U7,U8	whole system	https://doi.org/10.3390/rs17132291
+p345	A Multimodal Feature Fusion Framework for UAV Positioning in Weak GNSS Environments Using a Priori High-Resolution Satellite Imagery	2026	UD,U0,U1,U5,U3,U6,U8	whole system	https://doi.org/10.3390/rs18050752
+p355	Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation	2026	U1,U2,UD,U0,U3,U6,U8,U4,U5,U10	whole system	https://arxiv.org/abs/2603.22153
+p358	CPFL: Resilient Continuous UAV Localization via Cross-View Perception and Particle Filtering	2026	U1,U0,U4,UR,U5,U3,U6,U8,U10,U9	whole system	https://doi.org/10.3390/drones10060437
+p366	DSM-Free UAV Visual Localization via Latent-Depth Variable Projection and Structure-Adaptive Coupling	2026	U6,U7,U3,UG,U4,U8	whole system	https://arxiv.org/abs/2610.14945
+p376	Geolocalization of Unmanned Aerial Vehicle Images and Mapping onto Satellite Images Utilizing 3D Gaussian Splatting	2026	U1,UR,UG,U3,U6	map registration component; scene/rendered-image geolocation, not evaluated UAV ego-camera localization	https://doi.org/10.3390/s26041322
+pilot	PiLoT: Neural Pixel-to-3D Registration for UAV-based Ego and Target Geo-localization	2026	UD,U0,U4,U5,U7,U3,U8,U9,U10	whole system	https://arxiv.org/html/2603.20778v3
+pilot_v2	PiLoT v2: Pixel-to-Orthogonal Map Alignment for Free-view UAV Geo-localization	2026	UD,U1,U0,U4,U5,U7,U3,U6,U8,U9,U10	whole system	https://arxiv.org/abs/2606.31098
+precise_nav	Precise Vision-Aided Aerial Navigation	2014	U1,U5,U7,U3,U6,U10,UR,UG,U8,U0,U4	whole system	https://doi.org/10.1109/iros.2014.6942633
+r2loc	R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization	2026	U1,UD,U0,U4,U5,U3,U8	whole system	
+rarfloc	RARFLoc: Robust absolute and relative fused visual localization for UAVs	2026	U2,U3,U6,U4,UG,U7,U8,UR,U5,U9,U10,UD,U0	whole system	https://doi.org/10.1016/j.inffus.2025.103905
+render2loc	Render-and-Compare: Cross-view 6-DoF Localization from Noisy Prior	2023	U1,U5,U6,U4,U7,U8	whole system	https://arxiv.org/html/2302.06287
+retrieval_alignment	Leveraging Map Retrieval and Alignment for Robust UAV Visual Geo-Localization	2024	UD,U0,U1,U2,U3,U6,U4,U5,U8,UR,U10	whole system	https://doi.org/10.1109/tim.2024.3418097
+row116	Unsupervised Multi-view UAV Image Geo-localization via Iterative Rendering	2024	UR,UG,U3,U2,U6,U4,U9	adjacent scene-place retrieval and rendering; no evaluated UAV camera-coordinate readout	https://arxiv.org/abs/2411.14816v1
+row147	SAVL: Scene-Adaptive UAV Visual Localization Using Sparse Feature Extraction and Incremental Descriptor Mapping	2025	U2,UD,U0,U4,U5,U3,U6,U7,U8,U10	whole system	https://doi.org/10.3390/rs17142408
+row164	GRiM-Net: A Two-Stage Cross-View Visual Localization Framework for UAVs	2026	U2,UD,U0,U3,U6,U4,U5,U7,U8	single-image localizer	https://doi.org/10.3390/rs18101477
+row176	NGPS: GPS-Denied Aerial Geo-Localization and 2.5D Reconstruction via Deep Satellite Image Matching and Multi-Rate Sensor Fusion	2026	U2,UD,U0,U3,UR,U10,U6,U4,U5,U7,U8,U9	whole system	https://arxiv.org/abs/2607.18936
+row183	Real-Time Elevation and Orientation-Aware Visual Localization for GNSS-Denied Drone Navigation	2026	U1,U2,U0,UD,U3,U4,U6,U8,U9,U10	whole system: a per-frame visual-localization system with temporal smoothing; it is not a complete navigation solution	https://www.mdpi.com/2504-446X/10/6/445
+row188	SemGeoFrame: A Visual Matching Framework for Aircraft Based on Surface Semantic Information	2026	U5,UD,U0,U2,U3,U6,U7	map registration component	https://doi.org/10.3390/rs18091267
+row19	SemCityLoc: Aerial 6DoF Localization Using Semantic 3D City Models	2026	U1,UD,U0,U3,UG,U4,U5,U6,U8	whole system	https://arxiv.org/html/2606.27444
+row204	Long-range UAV Thermal Geo-localization with Satellite Imagery	2023	U1,UD,U2,U0,U3,U4,U6,U8	single-image localizer	https://arxiv.org/html/2306.02994
+row210	SCC-Loc: A Unified Semantic Cascade Consensus Framework for UAV Thermal Geo-Localization	2026	U0,U1,U2,U5,U3,U6,U4,UG,U7,U8,U9	whole system	https://arxiv.org/abs/2604.03120
+row22	Road-network-based Rapid Geolocalization	2020	U2,U3,U4,U6,U7,U9,U8	single-image localizer	https://arxiv.org/abs/1906.12174
+row23	TRANSLATING AERIAL IMAGES INTO STREET-MAP-LIKE REPRESENTATIONS FOR VISUAL SELF-LOCALIZATION OF UAVS	2019	U1,UD,U0,U3,U6,U8	single-image localizer	https://doi.org/10.5194/isprs-archives-xlii-2-w13-575-2019
+row24	Global Aerial Localisation Using Image and Map Embeddings	not stated	U2,UD,U0,U4,U3,U6,UR,U5,U8,U10	whole system	https://doi.org/10.1109/icra48506.2021.9562005
+row27	UAV Localization in Low‑Altitude GNSS‑Denied Environments Based on POI and Store Signage Text Matching in UAV Images	2023	U1,U2,U0,U3,U10,U4,U6,U7,U8	whole system	https://doi.org/10.3390/drones7070451
+row28	Geolocalization from Aerial Sensing Images Using Road Network Alignment	2024	U2,U0,U3,U6,UR,U10,U9,U4,U7,U8	whole system	https://doi.org/10.3390/rs16030482
+row29	Visual Localization Method for Unmanned Aerial Vehicles in Urban Scenes Based on Shape and Spatial Relationship Matching of Buildings	2024	UD,U0,U2,U4,U3,U5,U6,U7,U8	whole system	https://doi.org/10.3390/rs16163065
+row30	RTAPM: A Robust Top-View Absolute Positioning Method with Visual–Inertial Assisted Joint Optimization	2025	U2,UR,U4,U5,U3,U6,U7,UG,U10,U8	whole system	https://doi.org/10.3390/drones9010037
+row32	MatchCityLoc: Aerial Localization in LoD City Models via Surface Normal Matching	2026	U0,U4,U3,U5,U6,U9,U7,U8	single-image localizer	https://arxiv.org/abs/2610.27110
+row33	PlanarCityLoc: Breaking Silhouette Ambiguity in LoD Aerial Localization via 3D Planes	2026	U3,UG,U5,U4,U6,U8,U9,U7	single-image localizer	https://arxiv.org/abs/2610.26729
+row40	Evaluating Gaussian Splatting Maps for Absolute Visual Localization of UAVs	2026	U0,UD,U4,U1,U3,U5,U6,U7,U8	single-image localizer	https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/1183/2026/
+row44	Hi2-GSLoc: Dual-Hierarchical Gaussian-Specific Visual Relocalization for Remote Sensing	2025	U2,U1,U0,U3,U6,U7,U8,U5,U9	single-image localizer	https://arxiv.org/abs/2507.15683
+row46	RIM: A Retrieval-In-Matching Framework for Cross-Domain Global Visual Localization of UAVs	2026	U2,UD,U0,U3,U6,U4,U5,U7,U8	whole system	https://arxiv.org/abs/2607.20116
+row52	GNSS-denied geolocalization of UAVs using terrain-weighted constraint optimization	2024	U2,U5,U3,U6,U4,U7,U8,UG,U10	whole system	https://gaottian.github.io/assets/GNSS-deniedgeolocalization_of_UAVsusingterrain-weightedconstraint.pdf
+row53	Deep UAV Localization with Reference View Rendering	2020	UD,U0,U4,U5,U3,UR,U8,U10	whole system	https://arxiv.org/abs/2008.04619
+row55	Planetary UAV localization based on Multi-modal Registration with Pre-existing Digital Terrain Model	2021	UR,U10,U2,U3,U6,UG,U9,U8	whole system	https://arxiv.org/abs/2106.12738
+row56	Real-time Geo-localization Using Satellite Imagery and Topography for Unmanned Aerial Vehicles	2021	U1,U0,U4,U2,U3,U6,U5,U7,U8,U9	whole system: offline database preparation and online UAV ego-map localization	https://arxiv.org/abs/2108.03344
+row57	Expediting the Convergence of Global Localization of UAVs through Forward-Facing Camera Observation	2024	U1,U2,U0,U3,U6,UR,UG,U4,U5,U8,U10	map registration component	https://doi.org/10.3390/drones8070335
+row58	JointLoc: A Real-time Visual Localization Framework for Planetary UAVs Based on Joint Relative and Absolute Pose Estimation	2024	U2,U4,U5,U3,U6,U7,U8,U9,UR,U10,UG	whole system	https://doi.org/10.1109/IROS58592.2024.10802040
+row70	UAV Visual Localization in GNSS‑Denied Environments	2026	U2,U3,U4,U6,U7,U8	single-image localizer	https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/55/2026/
+row73	Jointly Optimized Global-Local Visual Localization of UAVs	2023	U2,UD,U0,U3,U5,U6,U4,U7,U8	whole system	https://arxiv.org/html/2310.08082
+row80	Robust GNSS Denied Localization for UAV Using Particle Filter and Visual Odometry	2019	U4,UR,U3,U5,U6,U8,U10	whole system	https://arxiv.org/abs/1910.12121
+row81	UAV Pose Estimation using Cross-view Geolocalization with Satellite Imagery	2019	U2,UD,U0,UR,U4,U5,U6,U8,U10	whole system	https://doi.org/10.1109/ICRA.2019.8794228
+row87	UAV Localization Using Autoencoded Satellite Images	2021	U2,UD,U0,U4,U5,U3,U6,U8,U9	map registration component	https://doi.org/10.1109/LRA.2021.3060397
+row94	iSimLoc: Visual Global Localization for Previously Unseen Environments with Simulated Images	2023	UD,U0,U2,U3,U4,U5,U6,U8	single-image localizer	https://doi.org/10.1109/TRO.2023.3238201
+satfix	SatFix: Absolute Visual Localization of UAVs in Satellite Maps from a Single Oblique Image	2026	U1,UD,U3,U5,U0,U4,U8	whole system	https://arxiv.org/abs/2610.11049
+scalloc	ScalLoc: Continuous Oblique Thermal UAV Geo-Localization with a 2D Satellite Map	2026	U3,U4,UG,UR,U6,U9,U5,U7,U8,U10	whole system	https://arxiv.org/html/2610.14866v1
+season_invariant	Season-invariant GNSS-denied visual localization for UAVs	2022	U1,U0,U4,U3,U5,U6,U8,U10	whole system	https://arxiv.org/abs/2110.01967
+shan	Google Map Aided Visual Navigation for UAVs in GPS-denied Environment	2015	U2,U3,U6,U8,UR,U4,U5,U9,U10	whole system	https://doi.org/10.1109/robio.2015.7418753
+skyreg2026	Pixel-wise Geo-registration of Drone Images	2026	UD,U2,U0,UG,U5,U7	map registration component	https://arxiv.org/pdf/2608.28891
+splattether2026	SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty	2026		outside: generic prebuilt-map visual-inertial localization; no identified aerial trial	https://arxiv.org/pdf/2611.35452
+swa_pf	SWA-PF: Semantic-Weighted Adaptive Particle Filter for Memory-Efficient 4-DoF UAV Localization in GNSS-Denied Environments	2025	U0,U2,U3,U4,U5,U6,U9,U8,U10	whole system	https://arxiv.org/abs/2509.13795
+terrain_pf	Particle Filters for Positioning, Navigation and Tracking	2002		outside: non-operational historical terrain-navigation context only	https://doi.org/10.1109/78.978396
+tokengeo	TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization	2026	UG,U3,U5,U6,U4	retrieval-only	
+uasthn	UASTHN: Uncertainty-Aware Deep Homography Estimation for UAV Satellite-Thermal Geo-localization	2025	U0,U3,U5,U6,U8,U9	map registration component	https://arxiv.org/html/2502.01035v1
+uavd4l	UAVD4L: A Large-Scale Dataset for UAV 6-DoF Localization	2024	U1,U2,U0,U3,U4,U7,U9,U8	whole system	https://arxiv.org/html/2401.05971
+university1652	University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization	2020	UD,U1,U0,U3,U5,U6,U4	data/evaluation	https://doi.org/10.1145/3394171.3413896
+visgeo_opt	A Visual Navigation Algorithm for UAV Based on Visual-Geography Optimization	2024	U2,U3,UR,UG,U10,U6,U4,U5,U7,U8,U9	whole system: visual navigation, geographic matching, initialization, and fused trajectory estimation	https://www.mdpi.com/2504-446x/8/7/313
+w00016	Altitude-Adaptive UAV-to-Map Image Matching for Aerial Geo-Localization	2026	UD,U0,U2,U3,UG,U6,U4	retrieval-only	https://arxiv.org/pdf/2602.23872
+w00023	ARC-Loc: Leveraging Azimuthal Ray Convergence as a Geometric Cue for Direct Cross-View Localization	2026		outside: ground-camera-to-satellite localization on VIGOR panoramas and KITTI driving images; no identified aerial-query experiment	https://arxiv.org/pdf/2609.04965
+w00250	MoM: Metric World Mapping on Maps	2026		outside: generic street-video metric mapping/localization; no identified aerial preflight-map trial	https://arxiv.org/pdf/2612.28885
+w00300	RASR: Range-Aware Scale Recovery for Metric UAV Navigation	2026		outside: goal-relative metric distance and heading command estimation	https://arxiv.org/pdf/2607.09815
+w00335	Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search	2026	U4,U1,UD,U0,U3,U5,U6,U8,U9,U10	whole system	https://arxiv.org/pdf/2612.23820
+w00351	SCAR: Satellite Imagery-Based Calibration for Aerial Recordings	2026	U3,U4,U5,U6,U7,U10,U0,U8	outside: visual-inertial camera/INS calibration refinement	https://arxiv.org/pdf/2602.16349
+w00356	Seeing Across Skies and Streets: Feedforward 3D Reconstruction from Satellite, Drone, and Ground Images	2026	UD,U0,UG,UR,U8	whole system	https://arxiv.org/pdf/2605.07978
+w00365	SkyVGGT: Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps	2026		outside: joint aerial–satellite metric 3D reconstruction	https://arxiv.org/pdf/2612.28188
+w00383	Structure-Aware Matching for Robust UAV Thermal-to-Satellite Geo-Localization	2026	UD,U0,U3,U5,U6,U4	retrieval-only: formal method outputs nearest reference index; geographic top-result distance appears only in evaluation	https://arxiv.org/pdf/2610.12835
+w00409	Unifying UAV Cross-View Geo-Localization via 3D Geometric Perception	2026	U2,U3,UR,UG,U6,U4,U9,U8	whole system	https://arxiv.org/pdf/2604.01747
+w00418	VFM-Loc: Training-Free Cross-View Geo-Localization via Aligning Discriminative Visual Hierarchies	2026	U3,U5,UD,U0,U6,U4	retrieval-only	https://arxiv.org/pdf/2603.13855
+w00452	X2Localizer: Cross-grained Alignment for Progressive Cross-view Video Geo-localization	2026		outside: progressive ground street-video-to-aerial-image localization; no aerial-query experiment	https://arxiv.org/pdf/2608.16658
+w02273	ForVis: An In-Field Dataset and Benchmark for VIO Using Under-Canopy UAV Flights in Forests	2026		data/evaluation	https://arxiv.org/pdf/2609.35482
+w03340	Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing	2026	U1,UD,U0,U3,U4,UG,U7,U9,U8,U10,UR	whole system	https://arxiv.org/pdf/2612.19001
+w03463	Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map	2026	U0,U2,UG,U1,U6,UR,U3,U4,U8	single-image topological place localizer against a prebuilt reference-video graph, with adjacent path-planning/servoing	https://arxiv.org/pdf/2612.36778
+w04049	Real-Time UAV Navigation Using Machine Learning, Satellite Images, and Continuously Operating High-Speed Cameras with Enhanced Image Matching and Robust Feature Tracking	2026		outside: non-operational mixed UAV/missile context only	https://navi.ion.org/content/navi/73/1/navi.775.full.pdf
+w06074	Drift-Corrected Monocular VIO and Perception-Aware Planning for Autonomous Drone Racing	2025	UD,U0,U3,UR,U5,U6,U7,U8,U9,U10	whole system	https://arxiv.org/pdf/2512.20475
+w08307	Hierarchical Spatial Discrimination for UAV Geo-Localization Under Continuous-Coverage Partial Matching	2026	UD,U0,U2,U3,U4,U6,U5	retrieval-only: ranked geographic tiles with overlap re-ranking	https://www.mdpi.com/2072-4292/18/19/3368/pdf
+w08480	MTA-Dataset: Multiple-Tilt-Angle Dataset for UAV–Satellite Image Matching	2026	U0,U4,U3,U5	data/evaluation	https://www.mdpi.com/2076-3417/16/5/2488/pdf
+w08649	Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation	2026		outside: multi-view visual disambiguation and feed-forward 3D reconstruction	https://arxiv.org/pdf/2612.25124
+w08700	RigidAnchor: Cross-View Geo-Localization for UAV via Iterative Planar Rigid Alignment	2026	UD,U0,U2,U5,U4,U3,U6,U8	single-image localizer	https://arxiv.org/pdf/2611.30278
+w08785	SkyPin: Benchmarking Target Geo-Localization from UAV Imagery on 2.5D Maps	2026	U1,U4,U5,U6,U7,U8	data/evaluation: target-geolocation benchmark with explicit internal camera-pose estimation; not an evaluated whole ego-localization system	https://www.mdpi.com/2504-446X/10/7/500/pdf
+w08913	UAV Visual Localization Method Based on Token-Level Local Matching Reranking and Neighborhood-Consistent Position Fusion	2026	U2,UD,U0,U3,U6,U4,U5,U8	whole system	https://www.mdpi.com/2072-4292/18/17/3016/pdf
+w10337	Hierarchical Fourier–Mellin Phase-Correlation Matching for UAV Vision-Based Sensing: Independent Geometric Validation and Relative Orientation	2026		outside: pairwise UAV image correspondence and relative camera orientation; no map-referenced ego-localization system	https://www.mdpi.com/1424-8220/26/22/7199/pdf
+w12018	Adaptive UAV Visual Localisation Based on Improved Gradient-Damping Newton Method	2026		target/ground-feature geolocation with a supplied camera ray; reported ego-trajectory experiment has an underdescribed camera-position readout	https://www.mdpi.com/2079-9292/15/10/1974/pdf?version=1778145730
+w12045	CLARA: Cross-View Landmark Acquisition, Retrieval, and Anchoring as an Edge-Deployed Visual Trigger for Loosely Coupled UAV Navigation	2026	U0,U2,UD,U3,U6,U9,U7	map-landmark recognition/event-trigger component; downstream INS ego-pose update not implemented	https://www.researchsquare.com/article/rs-9958865/latest.pdf
+w12070	Experimentation of an Integrated Vision-Aided Inertial Navigation System with Orthophoto Matching on a Fixed-Wing UAV	2026	U3,U5,U6,U9,U4,U8,U10	whole system	https://www.mdpi.com/2673-4591/126/1/3/pdf?version=1770369841
+w12096	Low-Rate Cross-View Map Updates for Drift-Bounded Fixed-Wing VIO in GNSS-Denied Missions	2026	U0,U10,UR,U3,U4,U5,U6,U8,U9	whole system: VIO plus low-rate map anchoring; GNSS extension specified but not evaluated	https://www.mdpi.com/2673-4591/163/1/28/pdf
+w12148	UAV Inertial Navigation Correction System Based on Deep Learning for Matching Camera Images and Satellite Imagery	2026	U1,UD,U0,U3,U4,U5,U6,U8	whole system	https://visnyk.vntu.edu.ua/index.php/visnyk/article/download/3513/3080
+w13296	PIVOT: Map-Identity Cross-Fitting for Thermal-to-Visible Localization	2026	U1,U2,UD,U0,U3,U5,U4,U6,U7,U8,U10,U9	whole system	https://www.mdpi.com/2226-4310/13/11/1045/pdf
+w13427	RGB AND NEAR-INFRARED AERIAL IMAGERY DATASET OF A FORESTED AREA WITH RTK-REFERENCED UAV TRAJECTORIES FOR VISUAL SLAM AND MULTISPECTRAL NAVIGATION DEVELOPMENT AND BENCHMARKING	2026	UD,U0,U3	data/evaluation	https://journals.vilniustech.lt/index.php/Aviation/article/download/28129/13596
+w14077	A Geographic Consistency-Constrained Cross-Modal Super-Resolution Matching Method for UAV Geo-Localization	2026	UD,U0,U2,U3,U5,U6,U8	single-image localizer	https://www.mdpi.com/2072-4292/18/15/2475/pdf
+w14243	Conservative Acceptance of Skyline Place Recognition for Global Corrections in GPS-Denied UAV Navigation	2026		outside: complete skyline navigation with references created online in the same flight; no evaluated preflight-map loading	https://www.mdpi.com/2079-9292/15/23/5615/pdf
+w14310	DFSA: Dynamic-Feature Collaborative Optimization and Semantic-Alignment Network for UAV Cross-View Geo-Localization	2026	UD,U0,U3,U5,U6,U4	retrieval-only	https://www.mdpi.com/2504-446X/10/8/632/pdf
+w14316	Direction-Robust UAV–Satellite Cross-View Geo-Localization via Spatial Adaptive Alignment and Circular Adjacent-Direction Gated Interaction	2026	UD,U0,U3,U5,U6,U4	retrieval-only	https://www.mdpi.com/2504-446X/10/11/846/pdf
+w14317	Directional Spike Feature Learning with Progressive Reweighting for Energy-Efficient Cross-View Geo-Localization	2026	UD,U0,U3,U5,U6,U4	retrieval-only	https://www.mdpi.com/1424-8220/26/17/5372/pdf
+w14571	Method for matching invariant representations of the terrain in the UAV navigation system	2026	U2,U6	map registration component	https://izvestswsu.elpub.ru/jour/article/download/1766/809
+w14654	PFIRNet: UAV-to-Satellite Cross-View Self-Localization via Continuous Probability Field Inference	2026	U2,UD,U0,U3,U5,U4,U6,U8,U9	whole system	https://www.mdpi.com/2072-4292/18/17/2984/pdf
+w14704	Reference-Based Exterior Orientation of Non-Metric Oblique Aerial Imagery with Reliability Screening and Multi-Frame Recovery	2026	U1,U2,UD,U0,U4,U3,U5,U6,U7,U8,U9,UR	whole system	https://www.kjrs.org/journal/download_pdf.php?doi=10.7780/kjrs.2026.42.5.1.9
+w14712	RENDER-AND-COMPARE GEO-REGISTRATION OF ANALOG-QUALITY UAV FRAMES FOR AUGMENTED REALITY	2026	U2,U5,U6,U7,U8,U9	map registration component	https://www.moderntechno.de/index.php/meit/article/download/meit47-01-141/4711410
+w14817	SLUG: Vision-Based UAV Self-Localization in GNSS-Denied Urban Environments	2026	U1,UD,U0,U2,U3,U6,U4,U8	single-image localizer	https://www.mdpi.com/1424-8220/26/19/6030/pdf
+w14827	Spatial Structure in UAV Visual Geolocalization: Controlled Evaluation of Descriptor Pooling and Geographic Index Partitioning	2026	U1,U2,U3,U6,U4,U8	single-image localizer: coarse tile-centre position with controlled retrieval variants	https://www.researchsquare.com/article/rs-11232244/latest.pdf
+w14876	TRACE-Loc: Causal Trajectory-Constrained Cross-View Localization for GNSS-Denied UAVs	2026	U2,UD,U0,U3,U6,U4,UR,U8,U10,U9	whole system: causal coarse map-tile place localization; replay assumes heading and offline height proxy, not demonstrated full GNSS-denied onboard navigation	https://www.mdpi.com/2504-446X/10/11/794/pdf
+w17258	MFAF: An EVA02-based Multi-scale Frequency Attention Fusion Method for Cross-View Geo-Localization	2026	UD,U0,U3,U5,U6,U4,U8	single-image localizer	https://arxiv.org/pdf/2509.12673
+w17511	Bi-Level Meta-Learning for Reliable Remote Sensing Image Registration	2026	UD,U0,U3,U5,U6,U9	map registration component	https://www.mdpi.com/2072-4292/18/12/2007/pdf
+w17803	Image registration from a UAV camera in geographic coordinates with projective distortion compensation	2026		map registration component	https://computeroptics.ru/KO/PDF/KO50-2/500210.pdf
+wildnav	Vision-based GNSS-Free Localization for UAVs in the Wild	2022	U1,U2,U3,U5,U6,U4,U8	single-image localizer	https://arxiv.org/abs/2210.09727
